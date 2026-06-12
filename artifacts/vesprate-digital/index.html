@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vesprate Digital — High-Converting Web Design Agency</title>
+  <meta name="description" content="Vesprate Digital creates modern websites that help businesses build trust, attract customers, and grow online. Get your free website demo today." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Vesprate Digital — Web Design Agency" />
+  <meta property="og:description" content="We design websites that build trust and generate real customers for your business." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vesprate Digital — Web Design Agency" />
+  <meta name="twitter:description" content="We design websites that build trust and generate real customers for your business." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0B0F1A;
+      --card: #111827;
+      --accent: #7C3AED;
+      --accent-hover: #6D28D9;
+      --text: #FFFFFF;
+      --muted: #9CA3AF;
+      --border: rgba(255,255,255,0.08);
+      --font: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; height: auto; }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── Layout ── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    section { padding: 72px 0; }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11,15,26,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .nav-logo {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .nav-logo span { color: var(--accent); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--accent-hover); }
+
+    /* ── BUTTONS ── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: background 0.2s, transform 0.15s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--text);
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s, transform 0.15s;
+      cursor: pointer;
+    }
+    .btn-outline:hover { border-color: rgba(255,255,255,0.3); transform: translateY(-1px); }
+
+    /* ── HERO ── */
+    #hero {
+      padding: 80px 0 72px;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(124,58,237,0.12);
+      border: 1px solid rgba(124,58,237,0.3);
+      color: #A78BFA;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .hero-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .hero-title em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 36px;
+      max-width: 480px;
+      line-height: 1.7;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .hero-img-wrap {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      aspect-ratio: 4/3;
+    }
+    .hero-img-wrap svg { width: 100%; height: 100%; }
+
+    /* ── TRUST BAR ── */
+    #trust {
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .trust-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .trust-item svg { color: var(--accent); flex-shrink: 0; }
+
+    /* ── ABOUT ── */
+    #about { text-align: center; }
+    .section-label {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .section-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .about-text {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    /* ── SERVICES ── */
+    #services { }
+    .services-header { text-align: center; margin-bottom: 48px; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+      transition: border-color 0.2s;
+    }
+    .service-card:hover { border-color: rgba(124,58,237,0.4); }
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(124,58,237,0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+    .service-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .service-desc { color: var(--muted); font-size: 0.9rem; line-height: 1.7; }
+
+    /* ── HOW IT WORKS ── */
+    #how { background: rgba(255,255,255,0.015); }
+    .how-header { text-align: center; margin-bottom: 48px; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .step-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    .step-num {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: rgba(124,58,237,0.25);
+      line-height: 1;
+      margin-bottom: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    .step-title { font-size: 1rem; font-weight: 700; color: var(--text); line-height: 1.4; }
+
+    /* ── PORTFOLIO ── */
+    #portfolio { }
+    .portfolio-header { text-align: center; margin-bottom: 48px; }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .portfolio-item {
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      aspect-ratio: 16/10;
+    }
+    .portfolio-item svg { width: 100%; height: 100%; }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials { background: rgba(255,255,255,0.015); }
+    .testimonials-header { text-align: center; margin-bottom: 48px; }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    .testimonial-stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 16px;
+      color: #FBBF24;
+    }
+    .testimonial-text {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testimonial-author {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .testimonial-role {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* ── LEAD FORM ── */
+    #contact { }
+    .contact-inner {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .contact-header { text-align: center; margin-bottom: 40px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 13px 16px;
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+      appearance: none;
+    }
+    .form-group select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239CA3AF' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 36px;
+      cursor: pointer;
+    }
+    .form-group select option { background: #111827; }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: rgba(156,163,175,0.5); }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-submit {
+      width: 100%;
+      padding: 16px;
+      font-size: 1rem;
+      margin-top: 8px;
+      justify-content: center;
+    }
+    .form-error { color: #F87171; font-size: 0.8rem; margin-top: 5px; display: none; }
+    .form-error.visible { display: block; }
+
+    /* ── FLOATING WA ── */
+    .wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 24px;
+      z-index: 999;
+      width: 56px;
+      height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      transition: transform 0.2s;
+    }
+    .wa-float:hover { transform: scale(1.08); }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-logo {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .footer-logo span { color: var(--accent); }
+    .footer-copy { color: var(--muted); font-size: 0.85rem; }
+    .footer-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #25D366;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 680px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-img-wrap { order: -1; }
+      .hero-title { font-size: 1.9rem; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .portfolio-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .trust-row { gap: 20px; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <span class="nav-logo">Vesprate<span>.</span></span>
+    <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="nav-cta">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Get Free Demo
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-label">
+          <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+          UK Web Design Agency
+        </div>
+        <h1 class="hero-title">Build <em>High-Converting</em> Websites for Your Business</h1>
+        <p class="hero-sub">Vesprate Digital creates modern websites that help businesses build trust, attract customers, and grow online.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            Get Free Website Demo
+          </a>
+          <a href="#portfolio" class="btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            View Portfolio
+          </a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <!-- Browser mockup illustration -->
+        <svg viewBox="0 0 520 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Web design preview">
+          <rect width="520" height="390" fill="#111827"/>
+          <!-- Browser chrome -->
+          <rect x="16" y="16" width="488" height="358" rx="8" fill="#1F2937" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <rect x="16" y="16" width="488" height="36" rx="8" fill="#1A2233"/>
+          <rect x="16" y="36" width="488" height="16" fill="#1A2233"/>
+          <!-- Traffic lights -->
+          <circle cx="38" cy="34" r="5" fill="#EF4444" opacity="0.7"/>
+          <circle cx="54" cy="34" r="5" fill="#F59E0B" opacity="0.7"/>
+          <circle cx="70" cy="34" r="5" fill="#10B981" opacity="0.7"/>
+          <!-- URL bar -->
+          <rect x="90" y="23" width="310" height="22" rx="4" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+          <text x="103" y="37" font-family="system-ui" font-size="9" fill="#9CA3AF">vespratedigital.com</text>
+          <!-- Page content -->
+          <!-- Hero area -->
+          <rect x="32" y="64" width="488" height="2" fill="rgba(255,255,255,0.04)"/>
+          <rect x="32" y="74" width="180" height="10" rx="2" fill="#7C3AED" opacity="0.8"/>
+          <rect x="32" y="92" width="300" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
+          <rect x="32" y="114" width="260" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
+          <rect x="32" y="136" width="220" height="8" rx="2" fill="rgba(156,163,175,0.5)"/>
+          <rect x="32" y="150" width="240" height="8" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <!-- CTA button -->
+          <rect x="32" y="170" width="130" height="32" rx="6" fill="#7C3AED"/>
+          <text x="54" y="190" font-family="system-ui" font-size="9" fill="white" font-weight="600">Get Free Demo</text>
+          <rect x="172" y="170" width="90" height="32" rx="6" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <text x="185" y="190" font-family="system-ui" font-size="9" fill="white">Portfolio</text>
+          <!-- Right image placeholder -->
+          <rect x="300" y="72" width="196" height="136" rx="8" fill="#0B0F1A" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+          <!-- Mini cards in right panel -->
+          <rect x="312" y="84" width="172" height="38" rx="5" fill="#1F2937"/>
+          <rect x="322" y="92" width="80" height="7" rx="2" fill="rgba(255,255,255,0.6)"/>
+          <rect x="322" y="105" width="120" height="5" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <rect x="312" y="130" width="172" height="38" rx="5" fill="#1F2937"/>
+          <rect x="322" y="138" width="60" height="7" rx="2" fill="#7C3AED" opacity="0.7"/>
+          <rect x="322" y="151" width="110" height="5" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <rect x="312" y="176" width="172" height="20" rx="5" fill="#7C3AED" opacity="0.2"/>
+          <!-- Services row -->
+          <rect x="32" y="224" width="145" height="70" rx="6" fill="#1F2937" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <rect x="44" y="236" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
+          <rect x="44" y="262" width="80" height="7" rx="2" fill="rgba(255,255,255,0.7)"/>
+          <rect x="44" y="276" width="110" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="191" y="224" width="145" height="70" rx="6" fill="#1F2937" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <rect x="203" y="236" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
+          <rect x="203" y="262" width="80" height="7" rx="2" fill="rgba(255,255,255,0.7)"/>
+          <rect x="203" y="276" width="110" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="350" y="224" width="145" height="70" rx="6" fill="#1F2937" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
+          <rect x="362" y="236" width="18" height="18" rx="3" fill="rgba(124,58,237,0.5)"/>
+          <rect x="362" y="262" width="80" height="7" rx="2" fill="rgba(255,255,255,0.7)"/>
+          <rect x="362" y="276" width="110" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <!-- Bottom stat row -->
+          <rect x="32" y="310" width="95" height="42" rx="5" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <text x="47" y="328" font-family="system-ui" font-size="11" fill="white" font-weight="700">98%</text>
+          <rect x="47" y="334" width="60" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="143" y="310" width="95" height="42" rx="5" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <text x="155" y="328" font-family="system-ui" font-size="11" fill="#7C3AED" font-weight="700">5 Days</text>
+          <rect x="155" y="334" width="60" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="254" y="310" width="95" height="42" rx="5" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <text x="265" y="328" font-family="system-ui" font-size="11" fill="white" font-weight="700">200+</text>
+          <rect x="265" y="334" width="65" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <!-- WhatsApp badge -->
+          <rect x="390" y="310" width="110" height="42" rx="8" fill="#25D366"/>
+          <text x="410" y="336" font-family="system-ui" font-size="10" fill="white" font-weight="600">WhatsApp Us</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div id="trust">
+  <div class="container">
+    <div class="trust-row">
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Fast Delivery
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        Mobile Optimized
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+        Conversion Focused
+      </div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        Business Ready
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <span class="section-label">About Us</span>
+    <h2 class="section-title">Built for Businesses That Mean Business</h2>
+    <p class="about-text">We design websites that build trust and generate real customers for your business. Every pixel is crafted for one purpose — to turn visitors into leads.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Our Services</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3 class="service-title">Web Design</h3>
+        <p class="service-desc">Premium, conversion-focused designs that make your business stand out and earn immediate trust from visitors.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3 class="service-title">Web Development</h3>
+        <p class="service-desc">Fast, secure, and scalable websites built with clean code — optimised for speed, SEO, and real performance scores.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        </div>
+        <h3 class="service-title">UI/UX Design</h3>
+        <p class="service-desc">Intuitive user experiences that guide visitors toward taking action — designed around your customer's journey.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="how-header">
+      <span class="section-label">The Process</span>
+      <h2 class="section-title">How It Works</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Submit Your Request</h3>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h3 class="step-title">We Design Your Demo</h3>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h3 class="step-title">Review on WhatsApp</h3>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Launch Your Website</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <div class="portfolio-header">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title">Recent Projects</h2>
+    </div>
+    <div class="portfolio-grid">
+      <!-- Portfolio 1: E-commerce -->
+      <div class="portfolio-item">
+        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E-commerce website project">
+          <rect width="520" height="325" fill="#0F172A"/>
+          <rect x="0" y="0" width="520" height="52" fill="#1E293B"/>
+          <rect x="16" y="18" width="90" height="16" rx="3" fill="#7C3AED"/>
+          <rect x="300" y="20" width="50" height="12" rx="2" fill="rgba(255,255,255,0.3)"/>
+          <rect x="360" y="20" width="50" height="12" rx="2" fill="rgba(255,255,255,0.3)"/>
+          <rect x="424" y="14" width="80" height="24" rx="4" fill="#7C3AED"/>
+          <rect x="16" y="70" width="240" height="220" rx="8" fill="#1E293B"/>
+          <rect x="28" y="82" width="216" height="130" rx="5" fill="#111827"/>
+          <rect x="28" y="220" width="150" height="12" rx="2" fill="rgba(255,255,255,0.6)"/>
+          <rect x="28" y="240" width="80" height="10" rx="2" fill="#7C3AED"/>
+          <rect x="28" y="260" width="200" height="7" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="270" y="70" width="234" height="100" rx="8" fill="#1E293B"/>
+          <rect x="282" y="82" width="210" height="60" rx="5" fill="#111827"/>
+          <rect x="282" y="150" width="120" height="10" rx="2" fill="rgba(255,255,255,0.6)"/>
+          <rect x="282" y="168" width="60" height="9" rx="2" fill="#7C3AED" opacity="0.7"/>
+          <rect x="270" y="180" width="110" height="55" rx="8" fill="#1E293B"/>
+          <rect x="282" y="190" width="86" height="35" rx="5" fill="#111827"/>
+          <rect x="390" y="180" width="114" height="55" rx="8" fill="#1E293B"/>
+          <rect x="402" y="190" width="90" height="35" rx="5" fill="#7C3AED" opacity="0.25"/>
+          <rect x="270" y="245" width="234" height="45" rx="8" fill="#7C3AED" opacity="0.15" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.3"/>
+          <text x="330" y="272" font-family="system-ui" font-size="11" fill="white" font-weight="600">Shop Collection</text>
+        </svg>
+      </div>
+      <!-- Portfolio 2: Restaurant -->
+      <div class="portfolio-item">
+        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Restaurant website project">
+          <rect width="520" height="325" fill="#0C1A0C"/>
+          <rect x="0" y="0" width="520" height="52" fill="#0F2510"/>
+          <rect x="16" y="18" width="110" height="16" rx="3" fill="#16A34A"/>
+          <rect x="220" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
+          <rect x="272" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
+          <rect x="324" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
+          <rect x="424" y="14" width="80" height="24" rx="4" fill="#16A34A"/>
+          <!-- Hero -->
+          <rect x="0" y="52" width="520" height="160" fill="#0A1F0A"/>
+          <rect x="0" y="52" width="520" height="160" fill="url(#grad1)"/>
+          <defs><linearGradient id="grad1" x1="0" y1="52" x2="520" y2="212" gradientUnits="userSpaceOnUse"><stop stop-color="#16A34A" stop-opacity="0.08"/><stop offset="1" stop-color="#0C1A0C" stop-opacity="0"/></linearGradient></defs>
+          <text x="100" y="120" font-family="Georgia" font-size="28" fill="white" font-weight="bold">Fine Dining</text>
+          <text x="100" y="148" font-family="Georgia" font-size="28" fill="#16A34A">Experience</text>
+          <rect x="100" y="165" width="130" height="30" rx="5" fill="#16A34A"/>
+          <rect x="340" y="70" width="160" height="130" rx="8" fill="#1A3320" stroke="#16A34A" stroke-width="1" stroke-opacity="0.3"/>
+          <!-- Menu cards -->
+          <rect x="16" y="225" width="152" height="85" rx="8" fill="#0F2510" stroke="rgba(22,163,74,0.2)" stroke-width="1"/>
+          <rect x="28" y="237" width="128" height="45" rx="4" fill="#0A1A0A"/>
+          <rect x="28" y="290" width="80" height="8" rx="2" fill="rgba(255,255,255,0.5)"/>
+          <rect x="180" y="225" width="152" height="85" rx="8" fill="#0F2510" stroke="rgba(22,163,74,0.2)" stroke-width="1"/>
+          <rect x="192" y="237" width="128" height="45" rx="4" fill="#0A1A0A"/>
+          <rect x="192" y="290" width="80" height="8" rx="2" fill="rgba(255,255,255,0.5)"/>
+          <rect x="344" y="225" width="160" height="85" rx="8" fill="#16A34A" opacity="0.15" stroke="#16A34A" stroke-width="1" stroke-opacity="0.4"/>
+          <text x="374" y="272" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="600">Reserve Table</text>
+        </svg>
+      </div>
+      <!-- Portfolio 3: Consulting -->
+      <div class="portfolio-item">
+        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Consulting firm website project">
+          <rect width="520" height="325" fill="#0D1117"/>
+          <rect x="0" y="0" width="520" height="52" fill="#161B22"/>
+          <rect x="16" y="20" width="30" height="12" rx="2" fill="rgba(255,255,255,0.7)"/>
+          <rect x="54" y="20" width="4" height="12" rx="1" fill="#7C3AED"/>
+          <rect x="66" y="20" width="60" height="12" rx="2" fill="rgba(255,255,255,0.3)"/>
+          <rect x="260" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.2)"/>
+          <rect x="310" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.2)"/>
+          <rect x="360" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.2)"/>
+          <rect x="418" y="13" width="90" height="26" rx="4" fill="#7C3AED"/>
+          <!-- Two col layout -->
+          <rect x="16" y="66" width="240" height="245" rx="8" fill="#161B22" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <rect x="28" y="78" width="80" height="8" rx="2" fill="#7C3AED" opacity="0.7"/>
+          <rect x="28" y="96" width="200" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
+          <rect x="28" y="116" width="180" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
+          <rect x="28" y="140" width="200" height="6" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <rect x="28" y="152" width="180" height="6" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="28" y="164" width="160" height="6" rx="2" fill="rgba(156,163,175,0.3)"/>
+          <rect x="28" y="186" width="110" height="28" rx="5" fill="#7C3AED"/>
+          <rect x="28" y="230" width="216" height="1" fill="rgba(255,255,255,0.06)"/>
+          <rect x="28" y="246" width="60" height="18" rx="3" fill="rgba(255,255,255,0.05)"/>
+          <text x="38" y="259" font-family="system-ui" font-size="10" fill="white" font-weight="700">98%</text>
+          <rect x="100" y="246" width="60" height="18" rx="3" fill="rgba(255,255,255,0.05)"/>
+          <text x="110" y="259" font-family="system-ui" font-size="10" fill="white" font-weight="700">200+</text>
+          <rect x="172" y="246" width="60" height="18" rx="3" fill="rgba(255,255,255,0.05)"/>
+          <text x="182" y="259" font-family="system-ui" font-size="10" fill="white" font-weight="700">5★</text>
+          <!-- Right col: services -->
+          <rect x="268" y="66" width="236" height="110" rx="8" fill="#161B22" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <rect x="280" y="80" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
+          <rect x="304" y="82" width="100" height="8" rx="2" fill="rgba(255,255,255,0.7)"/>
+          <rect x="304" y="96" width="150" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="280" y="120" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
+          <rect x="304" y="122" width="80" height="8" rx="2" fill="rgba(255,255,255,0.7)"/>
+          <rect x="304" y="136" width="140" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="268" y="188" width="236" height="123" rx="8" fill="#7C3AED" opacity="0.1" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.25"/>
+          <rect x="280" y="202" width="120" height="10" rx="2" fill="rgba(255,255,255,0.6)"/>
+          <rect x="280" y="218" width="200" height="6" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="280" y="230" width="170" height="6" rx="2" fill="rgba(156,163,175,0.3)"/>
+          <rect x="280" y="258" width="100" height="28" rx="5" fill="#7C3AED" opacity="0.7"/>
+          <text x="298" y="277" font-family="system-ui" font-size="9" fill="white" font-weight="600">Start Project</text>
+        </svg>
+      </div>
+      <!-- Portfolio 4: Fitness -->
+      <div class="portfolio-item">
+        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fitness website project">
+          <rect width="520" height="325" fill="#0F0A00"/>
+          <rect x="0" y="0" width="520" height="52" fill="#1A1000"/>
+          <rect x="16" y="18" width="100" height="16" rx="3" fill="#F59E0B"/>
+          <rect x="260" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
+          <rect x="312" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
+          <rect x="364" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
+          <rect x="426" y="14" width="80" height="24" rx="4" fill="#F59E0B"/>
+          <!-- Hero -->
+          <rect x="0" y="52" width="520" height="130" fill="#1A1000"/>
+          <rect x="16" y="68" width="280" height="20" rx="3" fill="rgba(255,255,255,0.85)"/>
+          <rect x="16" y="96" width="200" height="20" rx="3" fill="#F59E0B"/>
+          <rect x="16" y="126" width="240" height="6" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <rect x="16" y="138" width="220" height="6" rx="2" fill="rgba(156,163,175,0.35)"/>
+          <rect x="16" y="157" width="120" height="28" rx="5" fill="#F59E0B"/>
+          <rect x="350" y="58" width="154" height="114" rx="6" fill="#241800" stroke="#F59E0B" stroke-width="1" stroke-opacity="0.3"/>
+          <!-- Stats row -->
+          <rect x="0" y="192" width="174" height="133" fill="#1A1000"/>
+          <text x="16" y="230" font-family="system-ui" font-size="32" fill="#F59E0B" font-weight="800">500+</text>
+          <rect x="16" y="242" width="120" height="7" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <rect x="174" y="192" width="172" height="133" fill="#111000"/>
+          <text x="192" y="230" font-family="system-ui" font-size="32" fill="white" font-weight="800">15+</text>
+          <rect x="192" y="242" width="110" height="7" rx="2" fill="rgba(156,163,175,0.4)"/>
+          <rect x="346" y="192" width="174" height="133" fill="#F59E0B"/>
+          <text x="366" y="238" font-family="system-ui" font-size="14" fill="#1A1000" font-weight="800">Join Now</text>
+          <rect x="366" y="249" width="120" height="7" rx="2" fill="rgba(0,0,0,0.3)"/>
+          <rect x="366" y="263" width="100" height="7" rx="2" fill="rgba(0,0,0,0.2)"/>
+          <rect x="366" y="285" width="100" height="28" rx="5" fill="rgba(0,0,0,0.25)"/>
+          <text x="393" y="304" font-family="system-ui" font-size="10" fill="#1A1000" font-weight="700">Get Started</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <span class="section-label">Client Reviews</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 stars">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">"Very professional demo website. They delivered exactly what I envisioned and the turnaround time was impressive."</p>
+        <div class="testimonial-author">Business Owner</div>
+        <div class="testimonial-role">Retail Industry</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 stars">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">"Clean and modern design. The website they built for our market stall has brought in consistent enquiries every week."</p>
+        <div class="testimonial-author">Vendor</div>
+        <div class="testimonial-role">Market Trader</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars" aria-label="5 stars">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">"This looks like a real agency site. Exactly the level of quality we needed to compete with established brands in our space."</p>
+        <div class="testimonial-author">Startup Owner</div>
+        <div class="testimonial-role">Tech Startup</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD FORM -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-header">
+        <span class="section-label">Get Started</span>
+        <h2 class="section-title">Get Your Free Website Demo</h2>
+        <p style="color: var(--muted); margin-top: 12px; font-size: 0.95rem;">Fill in your details below and we'll send you a free website demo via WhatsApp.</p>
+      </div>
+      <form id="leadForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-name">Full Name <span style="color:#7C3AED">*</span></label>
+            <input type="text" id="f-name" name="name" placeholder="John Smith" autocomplete="name" />
+            <span class="form-error" id="err-name">Please enter your full name.</span>
+          </div>
+          <div class="form-group">
+            <label for="f-business">Business Name <span style="color:#7C3AED">*</span></label>
+            <input type="text" id="f-business" name="business" placeholder="Acme Ltd" autocomplete="organization" />
+            <span class="form-error" id="err-business">Please enter your business name.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-country">Country <span style="color:#7C3AED">*</span></label>
+            <select id="f-country" name="country">
+              <option value="">Select country</option>
+              <option value="United Kingdom">United Kingdom</option>
+              <option value="United States">United States</option>
+              <option value="Canada">Canada</option>
+              <option value="Australia">Australia</option>
+              <option value="Nigeria">Nigeria</option>
+              <option value="Ghana">Ghana</option>
+              <option value="Kenya">Kenya</option>
+              <option value="South Africa">South Africa</option>
+              <option value="India">India</option>
+              <option value="Pakistan">Pakistan</option>
+              <option value="Bangladesh">Bangladesh</option>
+              <option value="UAE">UAE</option>
+              <option value="Other">Other</option>
+            </select>
+            <span class="form-error" id="err-country">Please select your country.</span>
+          </div>
+          <div class="form-group">
+            <label for="f-type">Website Type <span style="color:#7C3AED">*</span></label>
+            <select id="f-type" name="type">
+              <option value="">Select type</option>
+              <option value="Business Website">Business Website</option>
+              <option value="E-Commerce Store">E-Commerce Store</option>
+              <option value="Portfolio Website">Portfolio Website</option>
+              <option value="Restaurant Website">Restaurant Website</option>
+              <option value="Landing Page">Landing Page</option>
+              <option value="Blog / News Site">Blog / News Site</option>
+              <option value="Other">Other</option>
+            </select>
+            <span class="form-error" id="err-type">Please select a website type.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f-budget">Budget <span style="color:#7C3AED">*</span></label>
+          <select id="f-budget" name="budget">
+            <option value="">Select budget range</option>
+            <option value="£200 – £500">£200 – £500</option>
+            <option value="£500 – £1,000">£500 – £1,000</option>
+            <option value="£1,000 – £2,500">£1,000 – £2,500</option>
+            <option value="£2,500 – £5,000">£2,500 – £5,000</option>
+            <option value="£5,000+">£5,000+</option>
+            <option value="Not Sure">Not Sure</option>
+          </select>
+          <span class="form-error" id="err-budget">Please select a budget range.</span>
+        </div>
+        <div class="form-group">
+          <label for="f-message">Message <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+          <textarea id="f-message" name="message" placeholder="Tell us a bit about your business and what you're looking for…"></textarea>
+        </div>
+        <button type="submit" class="btn-primary form-submit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Send via WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-logo">Vesprate<span>.</span></span>
+      <p class="footer-copy">&copy; 2024 Vesprate Digital. All rights reserved.</p>
+      <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="footer-wa">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/message/NBEZSE7HP5UBH1" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+<script>
+(function(){
+  var form = document.getElementById('leadForm');
+  if(!form) return;
+
+  function show(id){ document.getElementById(id).classList.add('visible'); }
+  function hide(id){ document.getElementById(id).classList.remove('visible'); }
+  function val(id){ return document.getElementById(id).value.trim(); }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var valid = true;
+
+    var name = val('f-name');
+    var business = val('f-business');
+    var country = val('f-country');
+    var type = val('f-type');
+    var budget = val('f-budget');
+    var message = val('f-message');
+
+    if(!name){ show('err-name'); valid=false; } else { hide('err-name'); }
+    if(!business){ show('err-business'); valid=false; } else { hide('err-business'); }
+    if(!country){ show('err-country'); valid=false; } else { hide('err-country'); }
+    if(!type){ show('err-type'); valid=false; } else { hide('err-type'); }
+    if(!budget){ show('err-budget'); valid=false; } else { hide('err-budget'); }
+
+    if(!valid) return;
+
+    var msg = [
+      'Hello Vesprate Digital \uD83D\uDC4B',
+      '',
+      'Name: ' + name,
+      'Business: ' + business,
+      'Country: ' + country,
+      'Website Type: ' + type,
+      'Budget: ' + budget,
+      message ? 'Message: ' + message : '',
+      '',
+      'I want a free website demo.'
+    ].filter(function(l){ return l !== undefined; }).join('\n');
+
+    var encoded = encodeURIComponent(msg);
+    window.location.href = 'https://wa.me/message/NBEZSE7HP5UBH1?text=' + encoded;
+  });
+})();
+</script>
+</body>
+</html>

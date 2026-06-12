@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["esnext", "dom"],
+    "moduleResolution": "bundler",
+    "types": ["node", "vite/client"]
+  },
+  "include": [],
+  "exclude": ["node_modules", "dist"]
+}
