@@ -10,8 +10,7 @@
   <meta property="og:description" content="We design websites that build trust and generate real customers for your business." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Vesprate Digital — Web Design Agency" />
-  <meta name="twitter:description" content="We design websites that build trust and generate real customers for your business." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%237C3AED'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-weight='800' font-size='18' fill='white'>V</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
@@ -21,6 +20,7 @@
     :root {
       --bg: #0B0F1A;
       --card: #111827;
+      --card2: #1F2937;
       --accent: #7C3AED;
       --accent-hover: #6D28D9;
       --text: #FFFFFF;
@@ -41,419 +41,299 @@
     }
 
     img { display: block; max-width: 100%; height: auto; }
-
     a { text-decoration: none; color: inherit; }
 
-    /* ── Layout ── */
     .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-
     section { padding: 72px 0; }
 
     /* ── NAV ── */
     nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(11,15,26,0.95);
-      backdrop-filter: blur(10px);
+      position: sticky; top: 0; z-index: 200;
+      background: rgba(11,15,26,0.96);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 16px 20px;
-      max-width: 1100px;
-      margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 20px; max-width: 1100px; margin: 0 auto;
     }
-    .nav-logo {
-      font-size: 1.1rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
-    }
+    .nav-logo { font-size: 1.1rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
     .nav-logo span { color: var(--accent); }
     .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--accent);
-      color: #fff;
-      padding: 9px 18px;
-      border-radius: 6px;
-      font-size: 0.875rem;
-      font-weight: 600;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #fff; padding: 9px 20px;
+      border-radius: 6px; font-size: 0.875rem; font-weight: 600;
       transition: background 0.2s;
     }
     .nav-cta:hover { background: var(--accent-hover); }
 
     /* ── BUTTONS ── */
     .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--accent);
-      color: #fff;
-      padding: 14px 28px;
-      border-radius: 8px;
-      font-size: 1rem;
-      font-weight: 600;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #fff; padding: 14px 28px;
+      border-radius: 8px; font-size: 1rem; font-weight: 600;
       transition: background 0.2s, transform 0.15s;
-      border: none;
-      cursor: pointer;
+      border: none; cursor: pointer; font-family: var(--font);
     }
     .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
-
     .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: transparent;
-      color: var(--text);
-      padding: 14px 28px;
-      border-radius: 8px;
-      font-size: 1rem;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      transition: border-color 0.2s, transform 0.15s;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; color: var(--text); padding: 14px 28px;
+      border-radius: 8px; font-size: 1rem; font-weight: 600;
+      border: 1px solid var(--border); transition: border-color 0.2s, transform 0.15s;
       cursor: pointer;
     }
     .btn-outline:hover { border-color: rgba(255,255,255,0.3); transform: translateY(-1px); }
 
     /* ── HERO ── */
-    #hero {
-      padding: 80px 0 72px;
-    }
+    #hero { padding: 80px 0 72px; }
     .hero-inner {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: center;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 56px; align-items: center;
     }
     .hero-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(124,58,237,0.12);
-      border: 1px solid rgba(124,58,237,0.3);
-      color: #A78BFA;
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 100px;
-      margin-bottom: 20px;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(124,58,237,0.12); border: 1px solid rgba(124,58,237,0.3);
+      color: #A78BFA; font-size: 0.78rem; font-weight: 700;
+      padding: 5px 12px; border-radius: 100px; margin-bottom: 20px;
+      letter-spacing: 0.06em; text-transform: uppercase;
     }
     .hero-title {
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 20px;
+      font-size: clamp(2rem, 3.8vw, 2.9rem); font-weight: 800;
+      line-height: 1.13; letter-spacing: -0.03em; margin-bottom: 20px;
     }
-    .hero-title em {
-      font-style: normal;
-      color: var(--accent);
-    }
+    .hero-title em { font-style: normal; color: var(--accent); }
     .hero-sub {
-      font-size: 1.1rem;
-      color: var(--muted);
-      margin-bottom: 36px;
-      max-width: 480px;
-      line-height: 1.7;
+      font-size: 1.05rem; color: var(--muted); margin-bottom: 36px;
+      max-width: 460px; line-height: 1.75;
     }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
     .hero-img-wrap {
-      position: relative;
-      border-radius: 12px;
-      overflow: hidden;
-      background: var(--card);
-      border: 1px solid var(--border);
+      position: relative; border-radius: 14px; overflow: hidden;
+      background: var(--card); border: 1px solid var(--border);
       aspect-ratio: 4/3;
     }
-    .hero-img-wrap svg { width: 100%; height: 100%; }
+    .hero-img-wrap img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .hero-img-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(160deg, rgba(11,15,26,0.1) 40%, rgba(11,15,26,0.75) 100%);
+      pointer-events: none;
+    }
 
     /* ── TRUST BAR ── */
     #trust {
-      padding: 28px 0;
+      padding: 26px 0;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
     .trust-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 40px;
-      flex-wrap: wrap;
+      display: flex; align-items: center; justify-content: center;
+      gap: 40px; flex-wrap: wrap;
     }
     .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 500;
+      display: flex; align-items: center; gap: 8px;
+      color: var(--muted); font-size: 0.875rem; font-weight: 500;
     }
     .trust-item svg { color: var(--accent); flex-shrink: 0; }
 
-    /* ── ABOUT ── */
-    #about { text-align: center; }
+    /* ── SECTION LABELS ── */
     .section-label {
-      display: inline-block;
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 14px;
+      display: inline-block; color: var(--accent); font-size: 0.75rem;
+      font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      margin-bottom: 12px;
     }
     .section-title {
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 16px;
+      font-size: clamp(1.6rem, 3vw, 2.15rem); font-weight: 800;
+      letter-spacing: -0.03em; margin-bottom: 16px;
     }
+
+    /* ── ABOUT ── */
+    #about { text-align: center; }
     .about-text {
-      font-size: 1.15rem;
-      color: var(--muted);
-      max-width: 600px;
-      margin: 0 auto;
-      line-height: 1.8;
+      font-size: 1.1rem; color: var(--muted); max-width: 580px;
+      margin: 0 auto; line-height: 1.8;
     }
 
     /* ── SERVICES ── */
-    #services { }
     .services-header { text-align: center; margin-bottom: 48px; }
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
+    .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
     .service-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 32px 28px;
-      transition: border-color 0.2s;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden; transition: border-color 0.2s;
     }
     .service-card:hover { border-color: rgba(124,58,237,0.4); }
+    .service-card-img { height: 160px; overflow: hidden; }
+    .service-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .service-card-body { padding: 24px 24px 28px; }
     .service-icon {
-      width: 48px;
-      height: 48px;
-      background: rgba(124,58,237,0.12);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-      color: var(--accent);
+      width: 44px; height: 44px;
+      background: rgba(124,58,237,0.12); border-radius: 9px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px; color: var(--accent);
     }
-    .service-title {
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-    .service-desc { color: var(--muted); font-size: 0.9rem; line-height: 1.7; }
+    .service-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .service-desc { color: var(--muted); font-size: 0.875rem; line-height: 1.7; }
 
     /* ── HOW IT WORKS ── */
     #how { background: rgba(255,255,255,0.015); }
     .how-header { text-align: center; margin-bottom: 48px; }
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 24px;
-    }
+    .steps-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
     .step-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px 24px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 28px 22px;
     }
     .step-num {
-      font-size: 2.5rem;
-      font-weight: 800;
-      color: rgba(124,58,237,0.25);
-      line-height: 1;
-      margin-bottom: 14px;
-      font-variant-numeric: tabular-nums;
+      font-size: 2.4rem; font-weight: 800;
+      color: rgba(124,58,237,0.22); line-height: 1;
+      margin-bottom: 14px; font-variant-numeric: tabular-nums;
     }
-    .step-title { font-size: 1rem; font-weight: 700; color: var(--text); line-height: 1.4; }
+    .step-title { font-size: 0.975rem; font-weight: 700; color: var(--text); line-height: 1.4; }
 
     /* ── PORTFOLIO ── */
-    #portfolio { }
     .portfolio-header { text-align: center; margin-bottom: 48px; }
-    .portfolio-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
+    .portfolio-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
     .portfolio-item {
-      border-radius: 10px;
-      overflow: hidden;
-      background: var(--card);
-      border: 1px solid var(--border);
+      border-radius: 10px; overflow: hidden;
+      background: var(--card); border: 1px solid var(--border);
       aspect-ratio: 16/10;
     }
-    .portfolio-item svg { width: 100%; height: 100%; }
+    .portfolio-item img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
 
     /* ── TESTIMONIALS ── */
     #testimonials { background: rgba(255,255,255,0.015); }
     .testimonials-header { text-align: center; margin-bottom: 48px; }
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
     .testimonial-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px 24px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 26px 22px;
     }
-    .testimonial-stars {
-      display: flex;
-      gap: 3px;
-      margin-bottom: 16px;
-      color: #FBBF24;
-    }
+    .testimonial-stars { display: flex; gap: 3px; margin-bottom: 14px; color: #FBBF24; }
     .testimonial-text {
-      color: var(--muted);
-      font-size: 0.95rem;
-      line-height: 1.7;
-      margin-bottom: 20px;
-      font-style: italic;
+      color: var(--muted); font-size: 0.925rem; line-height: 1.75;
+      margin-bottom: 18px; font-style: italic;
     }
-    .testimonial-author {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-    .testimonial-role {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
+    .testimonial-author { font-size: 0.85rem; font-weight: 600; color: var(--text); }
+    .testimonial-role { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
 
     /* ── LEAD FORM ── */
-    #contact { }
-    .contact-inner {
-      max-width: 680px;
-      margin: 0 auto;
-    }
+    .contact-inner { max-width: 680px; margin: 0 auto; }
     .contact-header { text-align: center; margin-bottom: 40px; }
-    .form-group { margin-bottom: 20px; }
+    .form-group { margin-bottom: 18px; }
     .form-group label {
-      display: block;
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 8px;
+      display: block; font-size: 0.85rem; font-weight: 600;
+      color: var(--text); margin-bottom: 7px;
     }
     .form-group input,
     .form-group select,
     .form-group textarea {
-      width: 100%;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 13px 16px;
-      color: var(--text);
-      font-family: var(--font);
-      font-size: 0.95rem;
-      outline: none;
+      width: 100%; background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; padding: 12px 16px; color: var(--text);
+      font-family: var(--font); font-size: 0.925rem; outline: none;
       transition: border-color 0.2s;
-      appearance: none;
     }
     .form-group select {
+      appearance: none;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239CA3AF' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 14px center;
-      padding-right: 36px;
-      cursor: pointer;
+      background-repeat: no-repeat; background-position: right 14px center;
+      padding-right: 36px; cursor: pointer;
     }
     .form-group select option { background: #111827; }
     .form-group input:focus,
     .form-group select:focus,
-    .form-group textarea:focus {
-      border-color: var(--accent);
-    }
+    .form-group textarea:focus { border-color: var(--accent); }
     .form-group input::placeholder,
-    .form-group textarea::placeholder { color: rgba(156,163,175,0.5); }
+    .form-group textarea::placeholder { color: rgba(156,163,175,0.45); }
     .form-group textarea { resize: vertical; min-height: 110px; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .form-submit {
-      width: 100%;
-      padding: 16px;
-      font-size: 1rem;
-      margin-top: 8px;
-      justify-content: center;
-    }
-    .form-error { color: #F87171; font-size: 0.8rem; margin-top: 5px; display: none; }
+    .form-submit { width: 100%; padding: 15px; font-size: 0.975rem; margin-top: 8px; justify-content: center; }
+    .form-error { color: #F87171; font-size: 0.78rem; margin-top: 4px; display: none; }
     .form-error.visible { display: block; }
+
+    /* ── CUSTOM COUNTRY SELECT ── */
+    .country-wrap { position: relative; }
+    .country-input-row {
+      display: flex; align-items: center;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; transition: border-color 0.2s;
+    }
+    .country-input-row.focused { border-color: var(--accent); }
+    .country-input-row input {
+      flex: 1; background: transparent; border: none !important;
+      outline: none; padding: 12px 14px; color: var(--text);
+      font-family: var(--font); font-size: 0.925rem; cursor: pointer;
+      width: 100%;
+    }
+    .country-input-row input::placeholder { color: rgba(156,163,175,0.45); }
+    .country-arrow {
+      margin-right: 14px; color: var(--muted); flex-shrink: 0;
+      transition: transform 0.2s; pointer-events: none;
+    }
+    .country-wrap.open .country-arrow { transform: rotate(180deg); }
+    .country-dropdown {
+      position: absolute; top: calc(100% + 4px); left: 0; right: 0;
+      background: #1F2937; border: 1px solid var(--border);
+      border-radius: 8px; max-height: 220px; overflow-y: auto;
+      z-index: 150; display: none;
+      scrollbar-width: thin; scrollbar-color: rgba(124,58,237,0.4) transparent;
+    }
+    .country-wrap.open .country-dropdown { display: block; }
+    .country-option {
+      padding: 9px 16px; font-size: 0.875rem; cursor: pointer;
+      color: var(--text); transition: background 0.1s;
+    }
+    .country-option:hover { background: rgba(124,58,237,0.15); }
+    .country-option.selected { color: var(--accent); font-weight: 600; }
+    .country-no-results {
+      padding: 12px 16px; font-size: 0.875rem; color: var(--muted);
+    }
 
     /* ── FLOATING WA ── */
     .wa-float {
-      position: fixed;
-      bottom: 28px;
-      right: 24px;
-      z-index: 999;
-      width: 56px;
-      height: 56px;
-      background: #25D366;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      position: fixed; bottom: 26px; right: 22px; z-index: 999;
+      width: 56px; height: 56px; background: #25D366;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.32);
       transition: transform 0.2s;
     }
     .wa-float:hover { transform: scale(1.08); }
 
     /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 32px 0;
-    }
+    footer { border-top: 1px solid var(--border); padding: 30px 0; }
     .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 14px;
     }
-    .footer-logo {
-      font-weight: 700;
-      font-size: 1rem;
-    }
+    .footer-logo { font-weight: 800; font-size: 1rem; }
     .footer-logo span { color: var(--accent); }
-    .footer-copy { color: var(--muted); font-size: 0.85rem; }
+    .footer-copy { color: var(--muted); font-size: 0.83rem; }
     .footer-wa {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: #25D366;
-      font-size: 0.875rem;
-      font-weight: 600;
+      display: inline-flex; align-items: center; gap: 6px;
+      color: #25D366; font-size: 0.875rem; font-weight: 600;
     }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
-      .steps-grid { grid-template-columns: repeat(2, 1fr); }
-      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid { grid-template-columns: repeat(2,1fr); }
+      .services-grid { grid-template-columns: repeat(2,1fr); }
     }
     @media (max-width: 680px) {
-      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; }
       .hero-img-wrap { order: -1; }
-      .hero-title { font-size: 1.9rem; }
+      .hero-title { font-size: 1.85rem; }
       .testimonials-grid { grid-template-columns: 1fr; }
       .services-grid { grid-template-columns: 1fr; }
       .steps-grid { grid-template-columns: 1fr; }
       .portfolio-grid { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
-      .trust-row { gap: 20px; }
+      .trust-row { gap: 18px; }
       .footer-inner { flex-direction: column; text-align: center; }
+      section { padding: 52px 0; }
+      #hero { padding: 52px 0; }
     }
   </style>
 </head>
@@ -464,7 +344,7 @@
   <div class="nav-inner">
     <span class="nav-logo">Vesprate<span>.</span></span>
     <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="nav-cta">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
       Get Free Demo
     </a>
   </div>
@@ -474,89 +354,33 @@
 <section id="hero">
   <div class="container">
     <div class="hero-inner">
-      <div class="hero-text">
+      <div>
         <div class="hero-label">
-          <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+          <svg width="7" height="7" viewBox="0 0 8 8" fill="currentColor" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
           UK Web Design Agency
         </div>
         <h1 class="hero-title">Build <em>High-Converting</em> Websites for Your Business</h1>
         <p class="hero-sub">Vesprate Digital creates modern websites that help businesses build trust, attract customers, and grow online.</p>
         <div class="hero-actions">
           <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="btn-primary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
             Get Free Website Demo
           </a>
           <a href="#portfolio" class="btn-outline">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
             View Portfolio
           </a>
         </div>
       </div>
       <div class="hero-img-wrap">
-        <!-- Browser mockup illustration -->
-        <svg viewBox="0 0 520 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Web design preview">
-          <rect width="520" height="390" fill="#111827"/>
-          <!-- Browser chrome -->
-          <rect x="16" y="16" width="488" height="358" rx="8" fill="#1F2937" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <rect x="16" y="16" width="488" height="36" rx="8" fill="#1A2233"/>
-          <rect x="16" y="36" width="488" height="16" fill="#1A2233"/>
-          <!-- Traffic lights -->
-          <circle cx="38" cy="34" r="5" fill="#EF4444" opacity="0.7"/>
-          <circle cx="54" cy="34" r="5" fill="#F59E0B" opacity="0.7"/>
-          <circle cx="70" cy="34" r="5" fill="#10B981" opacity="0.7"/>
-          <!-- URL bar -->
-          <rect x="90" y="23" width="310" height="22" rx="4" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-          <text x="103" y="37" font-family="system-ui" font-size="9" fill="#9CA3AF">vespratedigital.com</text>
-          <!-- Page content -->
-          <!-- Hero area -->
-          <rect x="32" y="64" width="488" height="2" fill="rgba(255,255,255,0.04)"/>
-          <rect x="32" y="74" width="180" height="10" rx="2" fill="#7C3AED" opacity="0.8"/>
-          <rect x="32" y="92" width="300" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
-          <rect x="32" y="114" width="260" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
-          <rect x="32" y="136" width="220" height="8" rx="2" fill="rgba(156,163,175,0.5)"/>
-          <rect x="32" y="150" width="240" height="8" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <!-- CTA button -->
-          <rect x="32" y="170" width="130" height="32" rx="6" fill="#7C3AED"/>
-          <text x="54" y="190" font-family="system-ui" font-size="9" fill="white" font-weight="600">Get Free Demo</text>
-          <rect x="172" y="170" width="90" height="32" rx="6" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
-          <text x="185" y="190" font-family="system-ui" font-size="9" fill="white">Portfolio</text>
-          <!-- Right image placeholder -->
-          <rect x="300" y="72" width="196" height="136" rx="8" fill="#0B0F1A" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
-          <!-- Mini cards in right panel -->
-          <rect x="312" y="84" width="172" height="38" rx="5" fill="#1F2937"/>
-          <rect x="322" y="92" width="80" height="7" rx="2" fill="rgba(255,255,255,0.6)"/>
-          <rect x="322" y="105" width="120" height="5" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <rect x="312" y="130" width="172" height="38" rx="5" fill="#1F2937"/>
-          <rect x="322" y="138" width="60" height="7" rx="2" fill="#7C3AED" opacity="0.7"/>
-          <rect x="322" y="151" width="110" height="5" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <rect x="312" y="176" width="172" height="20" rx="5" fill="#7C3AED" opacity="0.2"/>
-          <!-- Services row -->
-          <rect x="32" y="224" width="145" height="70" rx="6" fill="#1F2937" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <rect x="44" y="236" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
-          <rect x="44" y="262" width="80" height="7" rx="2" fill="rgba(255,255,255,0.7)"/>
-          <rect x="44" y="276" width="110" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="191" y="224" width="145" height="70" rx="6" fill="#1F2937" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <rect x="203" y="236" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
-          <rect x="203" y="262" width="80" height="7" rx="2" fill="rgba(255,255,255,0.7)"/>
-          <rect x="203" y="276" width="110" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="350" y="224" width="145" height="70" rx="6" fill="#1F2937" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
-          <rect x="362" y="236" width="18" height="18" rx="3" fill="rgba(124,58,237,0.5)"/>
-          <rect x="362" y="262" width="80" height="7" rx="2" fill="rgba(255,255,255,0.7)"/>
-          <rect x="362" y="276" width="110" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <!-- Bottom stat row -->
-          <rect x="32" y="310" width="95" height="42" rx="5" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <text x="47" y="328" font-family="system-ui" font-size="11" fill="white" font-weight="700">98%</text>
-          <rect x="47" y="334" width="60" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="143" y="310" width="95" height="42" rx="5" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <text x="155" y="328" font-family="system-ui" font-size="11" fill="#7C3AED" font-weight="700">5 Days</text>
-          <rect x="155" y="334" width="60" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="254" y="310" width="95" height="42" rx="5" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <text x="265" y="328" font-family="system-ui" font-size="11" fill="white" font-weight="700">200+</text>
-          <rect x="265" y="334" width="65" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <!-- WhatsApp badge -->
-          <rect x="390" y="310" width="110" height="42" rx="8" fill="#25D366"/>
-          <text x="410" y="336" font-family="system-ui" font-size="10" fill="white" font-weight="600">WhatsApp Us</text>
-        </svg>
+        <img
+          src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_800/v1781253456/Screenshot_20260612-093715_vqzfge.jpg"
+          alt="Vesprate Digital — professional web design preview"
+          loading="lazy"
+          width="800"
+          height="600"
+        />
+        <div class="hero-img-overlay"></div>
       </div>
     </div>
   </div>
@@ -567,19 +391,19 @@
   <div class="container">
     <div class="trust-row">
       <div class="trust-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
         Fast Delivery
       </div>
       <div class="trust-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
         Mobile Optimized
       </div>
       <div class="trust-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
         Conversion Focused
       </div>
       <div class="trust-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
         Business Ready
       </div>
     </div>
@@ -587,7 +411,7 @@
 </div>
 
 <!-- ABOUT -->
-<section id="about">
+<section id="about" style="text-align:center">
   <div class="container">
     <span class="section-label">About Us</span>
     <h2 class="section-title">Built for Businesses That Mean Business</h2>
@@ -604,25 +428,49 @@
     </div>
     <div class="services-grid">
       <div class="service-card">
-        <div class="service-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <div class="service-card-img">
+          <img
+            src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_600/v1781253292/executive-managers-looking-marketing-statistics-computer_ovpmxi.jpg"
+            alt="Web design strategy session"
+            loading="lazy"
+            width="600"
+            height="320"
+          />
         </div>
-        <h3 class="service-title">Web Design</h3>
-        <p class="service-desc">Premium, conversion-focused designs that make your business stand out and earn immediate trust from visitors.</p>
+        <div class="service-card-body">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="service-title">Web Design</h3>
+          <p class="service-desc">Premium, conversion-focused designs that make your business stand out and earn immediate trust from visitors.</p>
+        </div>
       </div>
       <div class="service-card">
-        <div class="service-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <div class="service-card-img">
+          <img
+            src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_600/v1781253751/Screenshot_20260612-093004_ohgclo.jpg"
+            alt="Web development in action"
+            loading="lazy"
+            width="600"
+            height="320"
+          />
         </div>
-        <h3 class="service-title">Web Development</h3>
-        <p class="service-desc">Fast, secure, and scalable websites built with clean code — optimised for speed, SEO, and real performance scores.</p>
+        <div class="service-card-body">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">Fast, secure, and scalable websites built with clean code — optimised for speed, SEO, and real performance scores.</p>
+        </div>
       </div>
       <div class="service-card">
-        <div class="service-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        <div class="service-card-body" style="padding-top:28px">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h3 class="service-title">UI/UX Design</h3>
+          <p class="service-desc">Intuitive user experiences that guide visitors toward taking action — designed around your customer's journey and goals.</p>
         </div>
-        <h3 class="service-title">UI/UX Design</h3>
-        <p class="service-desc">Intuitive user experiences that guide visitors toward taking action — designed around your customer's journey.</p>
       </div>
     </div>
   </div>
@@ -664,137 +512,41 @@
       <h2 class="section-title">Recent Projects</h2>
     </div>
     <div class="portfolio-grid">
-      <!-- Portfolio 1: E-commerce -->
       <div class="portfolio-item">
-        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E-commerce website project">
-          <rect width="520" height="325" fill="#0F172A"/>
-          <rect x="0" y="0" width="520" height="52" fill="#1E293B"/>
-          <rect x="16" y="18" width="90" height="16" rx="3" fill="#7C3AED"/>
-          <rect x="300" y="20" width="50" height="12" rx="2" fill="rgba(255,255,255,0.3)"/>
-          <rect x="360" y="20" width="50" height="12" rx="2" fill="rgba(255,255,255,0.3)"/>
-          <rect x="424" y="14" width="80" height="24" rx="4" fill="#7C3AED"/>
-          <rect x="16" y="70" width="240" height="220" rx="8" fill="#1E293B"/>
-          <rect x="28" y="82" width="216" height="130" rx="5" fill="#111827"/>
-          <rect x="28" y="220" width="150" height="12" rx="2" fill="rgba(255,255,255,0.6)"/>
-          <rect x="28" y="240" width="80" height="10" rx="2" fill="#7C3AED"/>
-          <rect x="28" y="260" width="200" height="7" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="270" y="70" width="234" height="100" rx="8" fill="#1E293B"/>
-          <rect x="282" y="82" width="210" height="60" rx="5" fill="#111827"/>
-          <rect x="282" y="150" width="120" height="10" rx="2" fill="rgba(255,255,255,0.6)"/>
-          <rect x="282" y="168" width="60" height="9" rx="2" fill="#7C3AED" opacity="0.7"/>
-          <rect x="270" y="180" width="110" height="55" rx="8" fill="#1E293B"/>
-          <rect x="282" y="190" width="86" height="35" rx="5" fill="#111827"/>
-          <rect x="390" y="180" width="114" height="55" rx="8" fill="#1E293B"/>
-          <rect x="402" y="190" width="90" height="35" rx="5" fill="#7C3AED" opacity="0.25"/>
-          <rect x="270" y="245" width="234" height="45" rx="8" fill="#7C3AED" opacity="0.15" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.3"/>
-          <text x="330" y="272" font-family="system-ui" font-size="11" fill="white" font-weight="600">Shop Collection</text>
-        </svg>
+        <img
+          src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_700/v1781253846/file_000000008be071f4a7ba57a59b174203_cqyfmn.png"
+          alt="Portfolio project 1"
+          loading="lazy"
+          width="700"
+          height="438"
+        />
       </div>
-      <!-- Portfolio 2: Restaurant -->
       <div class="portfolio-item">
-        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Restaurant website project">
-          <rect width="520" height="325" fill="#0C1A0C"/>
-          <rect x="0" y="0" width="520" height="52" fill="#0F2510"/>
-          <rect x="16" y="18" width="110" height="16" rx="3" fill="#16A34A"/>
-          <rect x="220" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
-          <rect x="272" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
-          <rect x="324" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
-          <rect x="424" y="14" width="80" height="24" rx="4" fill="#16A34A"/>
-          <!-- Hero -->
-          <rect x="0" y="52" width="520" height="160" fill="#0A1F0A"/>
-          <rect x="0" y="52" width="520" height="160" fill="url(#grad1)"/>
-          <defs><linearGradient id="grad1" x1="0" y1="52" x2="520" y2="212" gradientUnits="userSpaceOnUse"><stop stop-color="#16A34A" stop-opacity="0.08"/><stop offset="1" stop-color="#0C1A0C" stop-opacity="0"/></linearGradient></defs>
-          <text x="100" y="120" font-family="Georgia" font-size="28" fill="white" font-weight="bold">Fine Dining</text>
-          <text x="100" y="148" font-family="Georgia" font-size="28" fill="#16A34A">Experience</text>
-          <rect x="100" y="165" width="130" height="30" rx="5" fill="#16A34A"/>
-          <rect x="340" y="70" width="160" height="130" rx="8" fill="#1A3320" stroke="#16A34A" stroke-width="1" stroke-opacity="0.3"/>
-          <!-- Menu cards -->
-          <rect x="16" y="225" width="152" height="85" rx="8" fill="#0F2510" stroke="rgba(22,163,74,0.2)" stroke-width="1"/>
-          <rect x="28" y="237" width="128" height="45" rx="4" fill="#0A1A0A"/>
-          <rect x="28" y="290" width="80" height="8" rx="2" fill="rgba(255,255,255,0.5)"/>
-          <rect x="180" y="225" width="152" height="85" rx="8" fill="#0F2510" stroke="rgba(22,163,74,0.2)" stroke-width="1"/>
-          <rect x="192" y="237" width="128" height="45" rx="4" fill="#0A1A0A"/>
-          <rect x="192" y="290" width="80" height="8" rx="2" fill="rgba(255,255,255,0.5)"/>
-          <rect x="344" y="225" width="160" height="85" rx="8" fill="#16A34A" opacity="0.15" stroke="#16A34A" stroke-width="1" stroke-opacity="0.4"/>
-          <text x="374" y="272" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="600">Reserve Table</text>
-        </svg>
+        <img
+          src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_700/v1781253876/file_000000006644722f92ad2f5da9a4d1b3_lsvyyb.png"
+          alt="Portfolio project 2"
+          loading="lazy"
+          width="700"
+          height="438"
+        />
       </div>
-      <!-- Portfolio 3: Consulting -->
       <div class="portfolio-item">
-        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Consulting firm website project">
-          <rect width="520" height="325" fill="#0D1117"/>
-          <rect x="0" y="0" width="520" height="52" fill="#161B22"/>
-          <rect x="16" y="20" width="30" height="12" rx="2" fill="rgba(255,255,255,0.7)"/>
-          <rect x="54" y="20" width="4" height="12" rx="1" fill="#7C3AED"/>
-          <rect x="66" y="20" width="60" height="12" rx="2" fill="rgba(255,255,255,0.3)"/>
-          <rect x="260" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.2)"/>
-          <rect x="310" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.2)"/>
-          <rect x="360" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.2)"/>
-          <rect x="418" y="13" width="90" height="26" rx="4" fill="#7C3AED"/>
-          <!-- Two col layout -->
-          <rect x="16" y="66" width="240" height="245" rx="8" fill="#161B22" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <rect x="28" y="78" width="80" height="8" rx="2" fill="#7C3AED" opacity="0.7"/>
-          <rect x="28" y="96" width="200" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
-          <rect x="28" y="116" width="180" height="14" rx="2" fill="rgba(255,255,255,0.85)"/>
-          <rect x="28" y="140" width="200" height="6" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <rect x="28" y="152" width="180" height="6" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="28" y="164" width="160" height="6" rx="2" fill="rgba(156,163,175,0.3)"/>
-          <rect x="28" y="186" width="110" height="28" rx="5" fill="#7C3AED"/>
-          <rect x="28" y="230" width="216" height="1" fill="rgba(255,255,255,0.06)"/>
-          <rect x="28" y="246" width="60" height="18" rx="3" fill="rgba(255,255,255,0.05)"/>
-          <text x="38" y="259" font-family="system-ui" font-size="10" fill="white" font-weight="700">98%</text>
-          <rect x="100" y="246" width="60" height="18" rx="3" fill="rgba(255,255,255,0.05)"/>
-          <text x="110" y="259" font-family="system-ui" font-size="10" fill="white" font-weight="700">200+</text>
-          <rect x="172" y="246" width="60" height="18" rx="3" fill="rgba(255,255,255,0.05)"/>
-          <text x="182" y="259" font-family="system-ui" font-size="10" fill="white" font-weight="700">5★</text>
-          <!-- Right col: services -->
-          <rect x="268" y="66" width="236" height="110" rx="8" fill="#161B22" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-          <rect x="280" y="80" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
-          <rect x="304" y="82" width="100" height="8" rx="2" fill="rgba(255,255,255,0.7)"/>
-          <rect x="304" y="96" width="150" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="280" y="120" width="18" height="18" rx="3" fill="rgba(124,58,237,0.3)"/>
-          <rect x="304" y="122" width="80" height="8" rx="2" fill="rgba(255,255,255,0.7)"/>
-          <rect x="304" y="136" width="140" height="5" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="268" y="188" width="236" height="123" rx="8" fill="#7C3AED" opacity="0.1" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.25"/>
-          <rect x="280" y="202" width="120" height="10" rx="2" fill="rgba(255,255,255,0.6)"/>
-          <rect x="280" y="218" width="200" height="6" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="280" y="230" width="170" height="6" rx="2" fill="rgba(156,163,175,0.3)"/>
-          <rect x="280" y="258" width="100" height="28" rx="5" fill="#7C3AED" opacity="0.7"/>
-          <text x="298" y="277" font-family="system-ui" font-size="9" fill="white" font-weight="600">Start Project</text>
-        </svg>
+        <img
+          src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_700/v1781253909/file_00000000c9f07246b814de1f8d0aba11_pknbfm.png"
+          alt="Portfolio project 3"
+          loading="lazy"
+          width="700"
+          height="438"
+        />
       </div>
-      <!-- Portfolio 4: Fitness -->
       <div class="portfolio-item">
-        <svg viewBox="0 0 520 325" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fitness website project">
-          <rect width="520" height="325" fill="#0F0A00"/>
-          <rect x="0" y="0" width="520" height="52" fill="#1A1000"/>
-          <rect x="16" y="18" width="100" height="16" rx="3" fill="#F59E0B"/>
-          <rect x="260" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
-          <rect x="312" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
-          <rect x="364" y="20" width="40" height="12" rx="2" fill="rgba(255,255,255,0.25)"/>
-          <rect x="426" y="14" width="80" height="24" rx="4" fill="#F59E0B"/>
-          <!-- Hero -->
-          <rect x="0" y="52" width="520" height="130" fill="#1A1000"/>
-          <rect x="16" y="68" width="280" height="20" rx="3" fill="rgba(255,255,255,0.85)"/>
-          <rect x="16" y="96" width="200" height="20" rx="3" fill="#F59E0B"/>
-          <rect x="16" y="126" width="240" height="6" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <rect x="16" y="138" width="220" height="6" rx="2" fill="rgba(156,163,175,0.35)"/>
-          <rect x="16" y="157" width="120" height="28" rx="5" fill="#F59E0B"/>
-          <rect x="350" y="58" width="154" height="114" rx="6" fill="#241800" stroke="#F59E0B" stroke-width="1" stroke-opacity="0.3"/>
-          <!-- Stats row -->
-          <rect x="0" y="192" width="174" height="133" fill="#1A1000"/>
-          <text x="16" y="230" font-family="system-ui" font-size="32" fill="#F59E0B" font-weight="800">500+</text>
-          <rect x="16" y="242" width="120" height="7" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <rect x="174" y="192" width="172" height="133" fill="#111000"/>
-          <text x="192" y="230" font-family="system-ui" font-size="32" fill="white" font-weight="800">15+</text>
-          <rect x="192" y="242" width="110" height="7" rx="2" fill="rgba(156,163,175,0.4)"/>
-          <rect x="346" y="192" width="174" height="133" fill="#F59E0B"/>
-          <text x="366" y="238" font-family="system-ui" font-size="14" fill="#1A1000" font-weight="800">Join Now</text>
-          <rect x="366" y="249" width="120" height="7" rx="2" fill="rgba(0,0,0,0.3)"/>
-          <rect x="366" y="263" width="100" height="7" rx="2" fill="rgba(0,0,0,0.2)"/>
-          <rect x="366" y="285" width="100" height="28" rx="5" fill="rgba(0,0,0,0.25)"/>
-          <text x="393" y="304" font-family="system-ui" font-size="10" fill="#1A1000" font-weight="700">Get Started</text>
-        </svg>
+        <img
+          src="https://res.cloudinary.com/dsxeqehhp/image/upload/f_auto,q_auto,w_700/v1781254104/file_000000000c9871f4be66411de34981c2_zymn9g.png"
+          alt="Portfolio project 4"
+          loading="lazy"
+          width="700"
+          height="438"
+        />
       </div>
     </div>
   </div>
@@ -810,11 +562,11 @@
     <div class="testimonials-grid">
       <div class="testimonial-card">
         <div class="testimonial-stars" aria-label="5 stars">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <p class="testimonial-text">"Very professional demo website. They delivered exactly what I envisioned and the turnaround time was impressive."</p>
         <div class="testimonial-author">Business Owner</div>
@@ -822,11 +574,11 @@
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars" aria-label="5 stars">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <p class="testimonial-text">"Clean and modern design. The website they built for our market stall has brought in consistent enquiries every week."</p>
         <div class="testimonial-author">Vendor</div>
@@ -834,11 +586,11 @@
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars" aria-label="5 stars">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
         <p class="testimonial-text">"This looks like a real agency site. Exactly the level of quality we needed to compete with established brands in our space."</p>
         <div class="testimonial-author">Startup Owner</div>
@@ -855,7 +607,7 @@
       <div class="contact-header">
         <span class="section-label">Get Started</span>
         <h2 class="section-title">Get Your Free Website Demo</h2>
-        <p style="color: var(--muted); margin-top: 12px; font-size: 0.95rem;">Fill in your details below and we'll send you a free website demo via WhatsApp.</p>
+        <p style="color:var(--muted);margin-top:10px;font-size:0.925rem">Fill in your details and we'll send you a free demo via WhatsApp.</p>
       </div>
       <form id="leadForm" novalidate>
         <div class="form-row">
@@ -870,27 +622,22 @@
             <span class="form-error" id="err-business">Please enter your business name.</span>
           </div>
         </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="f-country">Country <span style="color:#7C3AED">*</span></label>
-            <select id="f-country" name="country">
-              <option value="">Select country</option>
-              <option value="United Kingdom">United Kingdom</option>
-              <option value="United States">United States</option>
-              <option value="Canada">Canada</option>
-              <option value="Australia">Australia</option>
-              <option value="Nigeria">Nigeria</option>
-              <option value="Ghana">Ghana</option>
-              <option value="Kenya">Kenya</option>
-              <option value="South Africa">South Africa</option>
-              <option value="India">India</option>
-              <option value="Pakistan">Pakistan</option>
-              <option value="Bangladesh">Bangladesh</option>
-              <option value="UAE">UAE</option>
-              <option value="Other">Other</option>
-            </select>
-            <span class="form-error" id="err-country">Please select your country.</span>
+
+        <!-- Country (searchable) -->
+        <div class="form-group">
+          <label>Country <span style="color:#7C3AED">*</span></label>
+          <div class="country-wrap" id="countryWrap">
+            <div class="country-input-row" id="countryInputRow">
+              <input type="text" id="f-country-search" placeholder="Search or select country…" autocomplete="off" />
+              <svg class="country-arrow" width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 8L1 3h10z"/></svg>
+            </div>
+            <div class="country-dropdown" id="countryDropdown"></div>
+            <input type="hidden" id="f-country" name="country" />
           </div>
+          <span class="form-error" id="err-country">Please select your country.</span>
+        </div>
+
+        <div class="form-row">
           <div class="form-group">
             <label for="f-type">Website Type <span style="color:#7C3AED">*</span></label>
             <select id="f-type" name="type">
@@ -905,26 +652,27 @@
             </select>
             <span class="form-error" id="err-type">Please select a website type.</span>
           </div>
+          <div class="form-group">
+            <label for="f-budget">Budget <span style="color:#7C3AED">*</span></label>
+            <select id="f-budget" name="budget">
+              <option value="">Select budget range</option>
+              <option value="£200 – £500">£200 – £500</option>
+              <option value="£500 – £1,000">£500 – £1,000</option>
+              <option value="£1,000 – £2,500">£1,000 – £2,500</option>
+              <option value="£2,500 – £5,000">£2,500 – £5,000</option>
+              <option value="£5,000+">£5,000+</option>
+              <option value="Not Sure">Not Sure</option>
+            </select>
+            <span class="form-error" id="err-budget">Please select a budget range.</span>
+          </div>
         </div>
-        <div class="form-group">
-          <label for="f-budget">Budget <span style="color:#7C3AED">*</span></label>
-          <select id="f-budget" name="budget">
-            <option value="">Select budget range</option>
-            <option value="£200 – £500">£200 – £500</option>
-            <option value="£500 – £1,000">£500 – £1,000</option>
-            <option value="£1,000 – £2,500">£1,000 – £2,500</option>
-            <option value="£2,500 – £5,000">£2,500 – £5,000</option>
-            <option value="£5,000+">£5,000+</option>
-            <option value="Not Sure">Not Sure</option>
-          </select>
-          <span class="form-error" id="err-budget">Please select a budget range.</span>
-        </div>
+
         <div class="form-group">
           <label for="f-message">Message <span style="color:var(--muted);font-weight:400">(optional)</span></label>
-          <textarea id="f-message" name="message" placeholder="Tell us a bit about your business and what you're looking for…"></textarea>
+          <textarea id="f-message" name="message" placeholder="Tell us about your business and what you're looking for…"></textarea>
         </div>
         <button type="submit" class="btn-primary form-submit">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
           Send via WhatsApp
         </button>
       </form>
@@ -939,62 +687,214 @@
       <span class="footer-logo">Vesprate<span>.</span></span>
       <p class="footer-copy">&copy; 2024 Vesprate Digital. All rights reserved.</p>
       <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="footer-wa">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         WhatsApp Us
       </a>
     </div>
   </div>
 </footer>
 
-<!-- FLOATING WHATSAPP -->
+<!-- FLOATING WA -->
 <a href="https://wa.me/message/NBEZSE7HP5UBH1" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
 </a>
 
 <script>
-(function(){
-  var form = document.getElementById('leadForm');
-  if(!form) return;
+(function () {
+  'use strict';
 
-  function show(id){ document.getElementById(id).classList.add('visible'); }
-  function hide(id){ document.getElementById(id).classList.remove('visible'); }
-  function val(id){ return document.getElementById(id).value.trim(); }
+  /* ── Country data: name + currency symbol ── */
+  var COUNTRIES = [
+    {n:'Afghanistan',c:'$'},{n:'Albania',c:'$'},{n:'Algeria',c:'$'},
+    {n:'Andorra',c:'€'},{n:'Angola',c:'$'},{n:'Antigua and Barbuda',c:'$'},
+    {n:'Argentina',c:'$'},{n:'Armenia',c:'$'},{n:'Australia',c:'A$'},
+    {n:'Austria',c:'€'},{n:'Azerbaijan',c:'$'},{n:'Bahamas',c:'$'},
+    {n:'Bahrain',c:'BD'},{n:'Bangladesh',c:'৳'},{n:'Barbados',c:'$'},
+    {n:'Belarus',c:'$'},{n:'Belgium',c:'€'},{n:'Belize',c:'$'},
+    {n:'Benin',c:'$'},{n:'Bhutan',c:'$'},{n:'Bolivia',c:'$'},
+    {n:'Bosnia and Herzegovina',c:'$'},{n:'Botswana',c:'P'},
+    {n:'Brazil',c:'R$'},{n:'Brunei',c:'$'},{n:'Bulgaria',c:'$'},
+    {n:'Burkina Faso',c:'$'},{n:'Burundi',c:'$'},{n:'Cabo Verde',c:'$'},
+    {n:'Cambodia',c:'$'},{n:'Cameroon',c:'$'},{n:'Canada',c:'C$'},
+    {n:'Central African Republic',c:'$'},{n:'Chad',c:'$'},
+    {n:'Chile',c:'$'},{n:'China',c:'¥'},{n:'Colombia',c:'$'},
+    {n:'Comoros',c:'$'},{n:'Congo',c:'$'},{n:'Costa Rica',c:'$'},
+    {n:'Croatia',c:'€'},{n:'Cuba',c:'$'},{n:'Cyprus',c:'€'},
+    {n:'Czech Republic',c:'Kč'},{n:'Denmark',c:'kr'},
+    {n:'Djibouti',c:'$'},{n:'Dominica',c:'$'},{n:'Dominican Republic',c:'$'},
+    {n:'Ecuador',c:'$'},{n:'Egypt',c:'£'},{n:'El Salvador',c:'$'},
+    {n:'Equatorial Guinea',c:'$'},{n:'Eritrea',c:'$'},
+    {n:'Estonia',c:'€'},{n:'Eswatini',c:'$'},{n:'Ethiopia',c:'$'},
+    {n:'Fiji',c:'$'},{n:'Finland',c:'€'},{n:'France',c:'€'},
+    {n:'Gabon',c:'$'},{n:'Gambia',c:'$'},{n:'Georgia',c:'$'},
+    {n:'Germany',c:'€'},{n:'Ghana',c:'GH₵'},{n:'Greece',c:'€'},
+    {n:'Grenada',c:'$'},{n:'Guatemala',c:'Q'},{n:'Guinea',c:'$'},
+    {n:'Guinea-Bissau',c:'$'},{n:'Guyana',c:'$'},{n:'Haiti',c:'$'},
+    {n:'Honduras',c:'$'},{n:'Hungary',c:'Ft'},{n:'Iceland',c:'kr'},
+    {n:'India',c:'₹'},{n:'Indonesia',c:'Rp'},{n:'Iran',c:'$'},
+    {n:'Iraq',c:'$'},{n:'Ireland',c:'€'},{n:'Israel',c:'₪'},
+    {n:'Italy',c:'€'},{n:'Jamaica',c:'$'},{n:'Japan',c:'¥'},
+    {n:'Jordan',c:'$'},{n:'Kazakhstan',c:'$'},{n:'Kenya',c:'KSh'},
+    {n:'Kiribati',c:'A$'},{n:'Kuwait',c:'KD'},{n:'Kyrgyzstan',c:'$'},
+    {n:'Laos',c:'$'},{n:'Latvia',c:'€'},{n:'Lebanon',c:'$'},
+    {n:'Lesotho',c:'$'},{n:'Liberia',c:'$'},{n:'Libya',c:'$'},
+    {n:'Liechtenstein',c:'CHF'},{n:'Lithuania',c:'€'},{n:'Luxembourg',c:'€'},
+    {n:'Madagascar',c:'$'},{n:'Malawi',c:'$'},{n:'Malaysia',c:'RM'},
+    {n:'Maldives',c:'$'},{n:'Mali',c:'$'},{n:'Malta',c:'€'},
+    {n:'Marshall Islands',c:'$'},{n:'Mauritania',c:'$'},{n:'Mauritius',c:'Rs'},
+    {n:'Mexico',c:'MX$'},{n:'Micronesia',c:'$'},{n:'Moldova',c:'$'},
+    {n:'Monaco',c:'€'},{n:'Mongolia',c:'$'},{n:'Montenegro',c:'€'},
+    {n:'Morocco',c:'$'},{n:'Mozambique',c:'$'},{n:'Myanmar',c:'$'},
+    {n:'Namibia',c:'N$'},{n:'Nauru',c:'A$'},{n:'Nepal',c:'₨'},
+    {n:'Netherlands',c:'€'},{n:'New Zealand',c:'NZ$'},{n:'Nicaragua',c:'$'},
+    {n:'Niger',c:'$'},{n:'Nigeria',c:'₦'},{n:'North Korea',c:'$'},
+    {n:'North Macedonia',c:'$'},{n:'Norway',c:'kr'},{n:'Oman',c:'OMR'},
+    {n:'Pakistan',c:'₨'},{n:'Palau',c:'$'},{n:'Palestine',c:'₪'},
+    {n:'Panama',c:'$'},{n:'Papua New Guinea',c:'$'},{n:'Paraguay',c:'$'},
+    {n:'Peru',c:'S/'},{n:'Philippines',c:'₱'},{n:'Poland',c:'zł'},
+    {n:'Portugal',c:'€'},{n:'Qatar',c:'QR'},{n:'Romania',c:'$'},
+    {n:'Russia',c:'₽'},{n:'Rwanda',c:'$'},{n:'Saint Kitts and Nevis',c:'$'},
+    {n:'Saint Lucia',c:'$'},{n:'Saint Vincent and the Grenadines',c:'$'},
+    {n:'Samoa',c:'$'},{n:'San Marino',c:'€'},{n:'Sao Tome and Principe',c:'$'},
+    {n:'Saudi Arabia',c:'SAR'},{n:'Senegal',c:'$'},{n:'Serbia',c:'$'},
+    {n:'Seychelles',c:'$'},{n:'Sierra Leone',c:'$'},{n:'Singapore',c:'S$'},
+    {n:'Slovakia',c:'€'},{n:'Slovenia',c:'€'},{n:'Solomon Islands',c:'$'},
+    {n:'Somalia',c:'$'},{n:'South Africa',c:'R'},{n:'South Korea',c:'₩'},
+    {n:'South Sudan',c:'$'},{n:'Spain',c:'€'},{n:'Sri Lanka',c:'Rs'},
+    {n:'Sudan',c:'$'},{n:'Suriname',c:'$'},{n:'Sweden',c:'kr'},
+    {n:'Switzerland',c:'CHF'},{n:'Syria',c:'$'},{n:'Taiwan',c:'NT$'},
+    {n:'Tajikistan',c:'$'},{n:'Tanzania',c:'$'},{n:'Thailand',c:'฿'},
+    {n:'Timor-Leste',c:'$'},{n:'Togo',c:'$'},{n:'Tonga',c:'$'},
+    {n:'Trinidad and Tobago',c:'TT$'},{n:'Tunisia',c:'$'},{n:'Turkey',c:'₺'},
+    {n:'Turkmenistan',c:'$'},{n:'Tuvalu',c:'A$'},{n:'Uganda',c:'$'},
+    {n:'Ukraine',c:'₴'},{n:'United Arab Emirates',c:'AED'},
+    {n:'United Kingdom',c:'£'},{n:'United States',c:'$'},
+    {n:'Uruguay',c:'$'},{n:'Uzbekistan',c:'$'},{n:'Vanuatu',c:'$'},
+    {n:'Vatican City',c:'€'},{n:'Venezuela',c:'Bs'},
+    {n:'Vietnam',c:'₫'},{n:'Yemen',c:'$'},{n:'Zambia',c:'ZK'},
+    {n:'Zimbabwe',c:'$'}
+  ];
 
-  form.addEventListener('submit', function(e){
+  /* Budget ranges (amounts only) */
+  var BUDGET_RANGES = ['200 – 500','500 – 1,000','1,000 – 2,500','2,500 – 5,000','5,000+'];
+  var currentCurrency = '£';
+
+  /* ── Searchable Country Dropdown ── */
+  var wrap      = document.getElementById('countryWrap');
+  var inputRow  = document.getElementById('countryInputRow');
+  var searchEl  = document.getElementById('f-country-search');
+  var dropdown  = document.getElementById('countryDropdown');
+  var hidden    = document.getElementById('f-country');
+
+  function renderOptions(query) {
+    var q = (query || '').toLowerCase().trim();
+    var filtered = q
+      ? COUNTRIES.filter(function(c){ return c.n.toLowerCase().indexOf(q) !== -1; })
+      : COUNTRIES;
+
+    if (!filtered.length) {
+      dropdown.innerHTML = '<div class="country-no-results">No results found.</div>';
+      return;
+    }
+    dropdown.innerHTML = filtered.map(function(c) {
+      var sel = hidden.value === c.n ? ' selected' : '';
+      return '<div class="country-option' + sel + '" data-name="' + c.n + '" data-currency="' + c.c + '">' + c.n + '</div>';
+    }).join('');
+
+    dropdown.querySelectorAll('.country-option').forEach(function(opt) {
+      opt.addEventListener('mousedown', function(e) {
+        e.preventDefault();
+        selectCountry(opt.dataset.name, opt.dataset.currency);
+      });
+    });
+  }
+
+  function selectCountry(name, currency) {
+    searchEl.value = name;
+    hidden.value   = name;
+    currentCurrency = currency;
+    wrap.classList.remove('open');
+    inputRow.classList.remove('focused');
+    updateBudget(currency);
+    document.getElementById('err-country').classList.remove('visible');
+  }
+
+  function updateBudget(sym) {
+    var sel = document.getElementById('f-budget');
+    var prev = sel.value;
+    var opts = sel.options;
+    /* rebuild range options (skip index 0 = placeholder, last = Not Sure) */
+    for (var i = 1; i < opts.length - 1; i++) {
+      var range = BUDGET_RANGES[i - 1];
+      if (range) {
+        opts[i].textContent = sym + range;
+        opts[i].value       = sym + range;
+      }
+    }
+    /* restore selection if still valid */
+    sel.value = prev && Array.from(opts).some(function(o){ return o.value === prev; }) ? prev : '';
+  }
+
+  searchEl.addEventListener('focus', function() {
+    wrap.classList.add('open');
+    inputRow.classList.add('focused');
+    renderOptions(searchEl.value);
+  });
+
+  searchEl.addEventListener('input', function() {
+    if (!wrap.classList.contains('open')) wrap.classList.add('open');
+    hidden.value = ''; /* reset until new selection */
+    renderOptions(searchEl.value);
+  });
+
+  document.addEventListener('click', function(e) {
+    if (!wrap.contains(e.target)) {
+      wrap.classList.remove('open');
+      inputRow.classList.remove('focused');
+      /* If user typed but didn't pick, clear the input */
+      if (!hidden.value) searchEl.value = '';
+    }
+  });
+
+  /* ── Form validation & WhatsApp submit ── */
+  function show(id) { document.getElementById(id).classList.add('visible'); }
+  function hide(id) { document.getElementById(id).classList.remove('visible'); }
+  function val(id)  { return document.getElementById(id).value.trim(); }
+
+  document.getElementById('leadForm').addEventListener('submit', function(e) {
     e.preventDefault();
-    var valid = true;
-
-    var name = val('f-name');
+    var valid    = true;
+    var name     = val('f-name');
     var business = val('f-business');
-    var country = val('f-country');
-    var type = val('f-type');
-    var budget = val('f-budget');
-    var message = val('f-message');
+    var country  = val('f-country');
+    var type     = val('f-type');
+    var budget   = val('f-budget');
+    var message  = val('f-message');
 
-    if(!name){ show('err-name'); valid=false; } else { hide('err-name'); }
-    if(!business){ show('err-business'); valid=false; } else { hide('err-business'); }
-    if(!country){ show('err-country'); valid=false; } else { hide('err-country'); }
-    if(!type){ show('err-type'); valid=false; } else { hide('err-type'); }
-    if(!budget){ show('err-budget'); valid=false; } else { hide('err-budget'); }
+    if (!name)     { show('err-name');     valid = false; } else { hide('err-name'); }
+    if (!business) { show('err-business'); valid = false; } else { hide('err-business'); }
+    if (!country)  { show('err-country');  valid = false; } else { hide('err-country'); }
+    if (!type)     { show('err-type');     valid = false; } else { hide('err-type'); }
+    if (!budget)   { show('err-budget');   valid = false; } else { hide('err-budget'); }
 
-    if(!valid) return;
+    if (!valid) return;
 
-    var msg = [
+    var lines = [
       'Hello Vesprate Digital \uD83D\uDC4B',
       '',
-      'Name: ' + name,
-      'Business: ' + business,
-      'Country: ' + country,
+      'Name: '         + name,
+      'Business: '     + business,
+      'Country: '      + country,
       'Website Type: ' + type,
-      'Budget: ' + budget,
-      message ? 'Message: ' + message : '',
-      '',
-      'I want a free website demo.'
-    ].filter(function(l){ return l !== undefined; }).join('\n');
+      'Budget: '       + budget,
+    ];
+    if (message) lines.push('Message: ' + message);
+    lines.push('', 'I want a free website demo.');
 
-    var encoded = encodeURIComponent(msg);
-    window.location.href = 'https://wa.me/message/NBEZSE7HP5UBH1?text=' + encoded;
+    window.location.href =
+      'https://wa.me/message/NBEZSE7HP5UBH1?text=' + encodeURIComponent(lines.join('\n'));
   });
+
 })();
 </script>
 </body>
