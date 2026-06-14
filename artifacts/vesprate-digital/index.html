@@ -251,8 +251,36 @@
     .form-group textarea { resize: vertical; min-height: 110px; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .form-submit { width: 100%; padding: 15px; font-size: 0.975rem; margin-top: 8px; justify-content: center; }
+    .form-submit:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
     .form-error { color: #F87171; font-size: 0.78rem; margin-top: 4px; display: none; }
     .form-error.visible { display: block; }
+    .form-success {
+      display: none; background: rgba(37,211,102,0.08);
+      border: 1px solid rgba(37,211,102,0.25); border-radius: 8px;
+      padding: 13px 18px; margin-top: 14px; color: #25D366;
+      font-size: 0.9rem; font-weight: 500; text-align: center;
+    }
+    .form-success.visible { display: block; }
+
+    /* ── BUDGET INPUT ── */
+    .budget-input-wrap {
+      display: flex; align-items: center;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; transition: border-color 0.2s; overflow: hidden;
+    }
+    .budget-input-wrap:focus-within { border-color: var(--accent); }
+    .budget-currency {
+      padding: 12px 8px 12px 16px;
+      color: var(--accent); font-size: 0.925rem; font-weight: 600;
+      flex-shrink: 0; user-select: none; min-width: 28px;
+    }
+    .budget-input-wrap input {
+      flex: 1; background: transparent; border: none !important;
+      border-radius: 0 !important; outline: none;
+      padding: 12px 16px 12px 4px; color: var(--text);
+      font-family: var(--font); font-size: 0.925rem;
+    }
+    .budget-input-wrap input::placeholder { color: rgba(156,163,175,0.45); }
 
     /* ── CUSTOM COUNTRY SELECT ── */
     .country-wrap { position: relative; }
@@ -343,7 +371,7 @@
 <nav>
   <div class="nav-inner">
     <span class="nav-logo">Vesprate<span>.</span></span>
-    <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="nav-cta">
+    <a href="https://wa.me/2349033856757" target="_blank" rel="noopener" class="nav-cta">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
       Get Free Demo
     </a>
@@ -362,7 +390,7 @@
         <h1 class="hero-title">Build <em>High-Converting</em> Websites for Your Business</h1>
         <p class="hero-sub">Vesprate Digital creates modern websites that help businesses build trust, attract customers, and grow online.</p>
         <div class="hero-actions">
-          <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="btn-primary">
+          <a href="https://wa.me/2349033856757" target="_blank" rel="noopener" class="btn-primary">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
             Get Free Website Demo
           </a>
@@ -654,16 +682,11 @@
           </div>
           <div class="form-group">
             <label for="f-budget">Budget <span style="color:#7C3AED">*</span></label>
-            <select id="f-budget" name="budget">
-              <option value="">Select budget range</option>
-              <option value="£200 – £500">£200 – £500</option>
-              <option value="£500 – £1,000">£500 – £1,000</option>
-              <option value="£1,000 – £2,500">£1,000 – £2,500</option>
-              <option value="£2,500 – £5,000">£2,500 – £5,000</option>
-              <option value="£5,000+">£5,000+</option>
-              <option value="Not Sure">Not Sure</option>
-            </select>
-            <span class="form-error" id="err-budget">Please select a budget range.</span>
+            <div class="budget-input-wrap">
+              <span class="budget-currency" id="budget-currency">£</span>
+              <input type="text" id="f-budget" name="budget" placeholder="300" autocomplete="off" inputmode="decimal" />
+            </div>
+            <span class="form-error" id="err-budget">Please enter your budget.</span>
           </div>
         </div>
 
@@ -671,10 +694,13 @@
           <label for="f-message">Message <span style="color:var(--muted);font-weight:400">(optional)</span></label>
           <textarea id="f-message" name="message" placeholder="Tell us about your business and what you're looking for…"></textarea>
         </div>
-        <button type="submit" class="btn-primary form-submit">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-          Send via WhatsApp
+        <button type="submit" id="submitBtn" class="btn-primary form-submit">
+          <svg id="submitIcon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          <span id="submitLabel">Send Request</span>
         </button>
+        <div class="form-success" id="formSuccess">
+          ✓ Opening WhatsApp… you'll be redirected in a moment.
+        </div>
       </form>
     </div>
   </div>
@@ -686,7 +712,7 @@
     <div class="footer-inner">
       <span class="footer-logo">Vesprate<span>.</span></span>
       <p class="footer-copy">&copy; 2024 Vesprate Digital. All rights reserved.</p>
-      <a href="https://wa.me/message/NBEZSE7HP5UBH1" target="_blank" rel="noopener" class="footer-wa">
+      <a href="https://wa.me/2349033856757" target="_blank" rel="noopener" class="footer-wa">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
         WhatsApp Us
       </a>
@@ -695,7 +721,7 @@
 </footer>
 
 <!-- FLOATING WA -->
-<a href="https://wa.me/message/NBEZSE7HP5UBH1" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+<a href="https://wa.me/2349033856757" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.122 1.526 5.854L.057 23.882a.5.5 0 0 0 .613.613l6.097-1.474A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.94 0-3.76-.524-5.32-1.436l-.379-.224-3.927.948.964-3.857-.247-.393A9.937 9.937 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
 </a>
 
@@ -703,136 +729,157 @@
 (function () {
   'use strict';
 
-  /* ── Country data: name + currency symbol ── */
+  /* ─────────────────────────────────────────
+     Country data — 195 countries, alphabetical
+     c = currency symbol, ph = budget placeholder
+  ───────────────────────────────────────── */
   var COUNTRIES = [
-    {n:'Afghanistan',c:'$'},{n:'Albania',c:'$'},{n:'Algeria',c:'$'},
-    {n:'Andorra',c:'€'},{n:'Angola',c:'$'},{n:'Antigua and Barbuda',c:'$'},
-    {n:'Argentina',c:'$'},{n:'Armenia',c:'$'},{n:'Australia',c:'A$'},
-    {n:'Austria',c:'€'},{n:'Azerbaijan',c:'$'},{n:'Bahamas',c:'$'},
-    {n:'Bahrain',c:'BD'},{n:'Bangladesh',c:'৳'},{n:'Barbados',c:'$'},
-    {n:'Belarus',c:'$'},{n:'Belgium',c:'€'},{n:'Belize',c:'$'},
-    {n:'Benin',c:'$'},{n:'Bhutan',c:'$'},{n:'Bolivia',c:'$'},
-    {n:'Bosnia and Herzegovina',c:'$'},{n:'Botswana',c:'P'},
-    {n:'Brazil',c:'R$'},{n:'Brunei',c:'$'},{n:'Bulgaria',c:'$'},
-    {n:'Burkina Faso',c:'$'},{n:'Burundi',c:'$'},{n:'Cabo Verde',c:'$'},
-    {n:'Cambodia',c:'$'},{n:'Cameroon',c:'$'},{n:'Canada',c:'C$'},
-    {n:'Central African Republic',c:'$'},{n:'Chad',c:'$'},
-    {n:'Chile',c:'$'},{n:'China',c:'¥'},{n:'Colombia',c:'$'},
-    {n:'Comoros',c:'$'},{n:'Congo',c:'$'},{n:'Costa Rica',c:'$'},
-    {n:'Croatia',c:'€'},{n:'Cuba',c:'$'},{n:'Cyprus',c:'€'},
-    {n:'Czech Republic',c:'Kč'},{n:'Denmark',c:'kr'},
-    {n:'Djibouti',c:'$'},{n:'Dominica',c:'$'},{n:'Dominican Republic',c:'$'},
-    {n:'Ecuador',c:'$'},{n:'Egypt',c:'£'},{n:'El Salvador',c:'$'},
-    {n:'Equatorial Guinea',c:'$'},{n:'Eritrea',c:'$'},
-    {n:'Estonia',c:'€'},{n:'Eswatini',c:'$'},{n:'Ethiopia',c:'$'},
-    {n:'Fiji',c:'$'},{n:'Finland',c:'€'},{n:'France',c:'€'},
-    {n:'Gabon',c:'$'},{n:'Gambia',c:'$'},{n:'Georgia',c:'$'},
-    {n:'Germany',c:'€'},{n:'Ghana',c:'GH₵'},{n:'Greece',c:'€'},
-    {n:'Grenada',c:'$'},{n:'Guatemala',c:'Q'},{n:'Guinea',c:'$'},
-    {n:'Guinea-Bissau',c:'$'},{n:'Guyana',c:'$'},{n:'Haiti',c:'$'},
-    {n:'Honduras',c:'$'},{n:'Hungary',c:'Ft'},{n:'Iceland',c:'kr'},
-    {n:'India',c:'₹'},{n:'Indonesia',c:'Rp'},{n:'Iran',c:'$'},
-    {n:'Iraq',c:'$'},{n:'Ireland',c:'€'},{n:'Israel',c:'₪'},
-    {n:'Italy',c:'€'},{n:'Jamaica',c:'$'},{n:'Japan',c:'¥'},
-    {n:'Jordan',c:'$'},{n:'Kazakhstan',c:'$'},{n:'Kenya',c:'KSh'},
-    {n:'Kiribati',c:'A$'},{n:'Kuwait',c:'KD'},{n:'Kyrgyzstan',c:'$'},
-    {n:'Laos',c:'$'},{n:'Latvia',c:'€'},{n:'Lebanon',c:'$'},
-    {n:'Lesotho',c:'$'},{n:'Liberia',c:'$'},{n:'Libya',c:'$'},
-    {n:'Liechtenstein',c:'CHF'},{n:'Lithuania',c:'€'},{n:'Luxembourg',c:'€'},
-    {n:'Madagascar',c:'$'},{n:'Malawi',c:'$'},{n:'Malaysia',c:'RM'},
-    {n:'Maldives',c:'$'},{n:'Mali',c:'$'},{n:'Malta',c:'€'},
-    {n:'Marshall Islands',c:'$'},{n:'Mauritania',c:'$'},{n:'Mauritius',c:'Rs'},
-    {n:'Mexico',c:'MX$'},{n:'Micronesia',c:'$'},{n:'Moldova',c:'$'},
-    {n:'Monaco',c:'€'},{n:'Mongolia',c:'$'},{n:'Montenegro',c:'€'},
-    {n:'Morocco',c:'$'},{n:'Mozambique',c:'$'},{n:'Myanmar',c:'$'},
-    {n:'Namibia',c:'N$'},{n:'Nauru',c:'A$'},{n:'Nepal',c:'₨'},
-    {n:'Netherlands',c:'€'},{n:'New Zealand',c:'NZ$'},{n:'Nicaragua',c:'$'},
-    {n:'Niger',c:'$'},{n:'Nigeria',c:'₦'},{n:'North Korea',c:'$'},
-    {n:'North Macedonia',c:'$'},{n:'Norway',c:'kr'},{n:'Oman',c:'OMR'},
-    {n:'Pakistan',c:'₨'},{n:'Palau',c:'$'},{n:'Palestine',c:'₪'},
-    {n:'Panama',c:'$'},{n:'Papua New Guinea',c:'$'},{n:'Paraguay',c:'$'},
-    {n:'Peru',c:'S/'},{n:'Philippines',c:'₱'},{n:'Poland',c:'zł'},
-    {n:'Portugal',c:'€'},{n:'Qatar',c:'QR'},{n:'Romania',c:'$'},
-    {n:'Russia',c:'₽'},{n:'Rwanda',c:'$'},{n:'Saint Kitts and Nevis',c:'$'},
-    {n:'Saint Lucia',c:'$'},{n:'Saint Vincent and the Grenadines',c:'$'},
-    {n:'Samoa',c:'$'},{n:'San Marino',c:'€'},{n:'Sao Tome and Principe',c:'$'},
-    {n:'Saudi Arabia',c:'SAR'},{n:'Senegal',c:'$'},{n:'Serbia',c:'$'},
-    {n:'Seychelles',c:'$'},{n:'Sierra Leone',c:'$'},{n:'Singapore',c:'S$'},
-    {n:'Slovakia',c:'€'},{n:'Slovenia',c:'€'},{n:'Solomon Islands',c:'$'},
-    {n:'Somalia',c:'$'},{n:'South Africa',c:'R'},{n:'South Korea',c:'₩'},
-    {n:'South Sudan',c:'$'},{n:'Spain',c:'€'},{n:'Sri Lanka',c:'Rs'},
-    {n:'Sudan',c:'$'},{n:'Suriname',c:'$'},{n:'Sweden',c:'kr'},
-    {n:'Switzerland',c:'CHF'},{n:'Syria',c:'$'},{n:'Taiwan',c:'NT$'},
-    {n:'Tajikistan',c:'$'},{n:'Tanzania',c:'$'},{n:'Thailand',c:'฿'},
-    {n:'Timor-Leste',c:'$'},{n:'Togo',c:'$'},{n:'Tonga',c:'$'},
-    {n:'Trinidad and Tobago',c:'TT$'},{n:'Tunisia',c:'$'},{n:'Turkey',c:'₺'},
-    {n:'Turkmenistan',c:'$'},{n:'Tuvalu',c:'A$'},{n:'Uganda',c:'$'},
-    {n:'Ukraine',c:'₴'},{n:'United Arab Emirates',c:'AED'},
-    {n:'United Kingdom',c:'£'},{n:'United States',c:'$'},
-    {n:'Uruguay',c:'$'},{n:'Uzbekistan',c:'$'},{n:'Vanuatu',c:'$'},
-    {n:'Vatican City',c:'€'},{n:'Venezuela',c:'Bs'},
-    {n:'Vietnam',c:'₫'},{n:'Yemen',c:'$'},{n:'Zambia',c:'ZK'},
-    {n:'Zimbabwe',c:'$'}
+    {n:'Afghanistan',c:'$',ph:'500'},{n:'Albania',c:'$',ph:'300'},
+    {n:'Algeria',c:'$',ph:'300'},{n:'Andorra',c:'€',ph:'500'},
+    {n:'Angola',c:'$',ph:'300'},{n:'Antigua and Barbuda',c:'$',ph:'400'},
+    {n:'Argentina',c:'$',ph:'300'},{n:'Armenia',c:'$',ph:'300'},
+    {n:'Australia',c:'A$',ph:'800'},{n:'Austria',c:'€',ph:'600'},
+    {n:'Azerbaijan',c:'$',ph:'300'},{n:'Bahamas',c:'$',ph:'500'},
+    {n:'Bahrain',c:'BD',ph:'200'},{n:'Bangladesh',c:'৳',ph:'25,000'},
+    {n:'Barbados',c:'$',ph:'500'},{n:'Belarus',c:'$',ph:'300'},
+    {n:'Belgium',c:'€',ph:'600'},{n:'Belize',c:'$',ph:'300'},
+    {n:'Benin',c:'$',ph:'200'},{n:'Bhutan',c:'$',ph:'200'},
+    {n:'Bolivia',c:'$',ph:'300'},{n:'Bosnia and Herzegovina',c:'$',ph:'300'},
+    {n:'Botswana',c:'P',ph:'5,000'},{n:'Brazil',c:'R$',ph:'2,000'},
+    {n:'Brunei',c:'$',ph:'400'},{n:'Bulgaria',c:'$',ph:'300'},
+    {n:'Burkina Faso',c:'$',ph:'200'},{n:'Burundi',c:'$',ph:'200'},
+    {n:'Cabo Verde',c:'$',ph:'200'},{n:'Cambodia',c:'$',ph:'300'},
+    {n:'Cameroon',c:'$',ph:'200'},{n:'Canada',c:'C$',ph:'700'},
+    {n:'Central African Republic',c:'$',ph:'200'},{n:'Chad',c:'$',ph:'200'},
+    {n:'Chile',c:'$',ph:'300'},{n:'China',c:'¥',ph:'3,500'},
+    {n:'Colombia',c:'$',ph:'300'},{n:'Comoros',c:'$',ph:'200'},
+    {n:'Congo',c:'$',ph:'200'},{n:'Costa Rica',c:'$',ph:'300'},
+    {n:'Croatia',c:'€',ph:'500'},{n:'Cuba',c:'$',ph:'300'},
+    {n:'Cyprus',c:'€',ph:'500'},{n:'Czech Republic',c:'Kč',ph:'12,000'},
+    {n:'Denmark',c:'kr',ph:'4,000'},{n:'Djibouti',c:'$',ph:'200'},
+    {n:'Dominica',c:'$',ph:'300'},{n:'Dominican Republic',c:'$',ph:'300'},
+    {n:'Ecuador',c:'$',ph:'300'},{n:'Egypt',c:'£',ph:'15,000'},
+    {n:'El Salvador',c:'$',ph:'300'},{n:'Equatorial Guinea',c:'$',ph:'200'},
+    {n:'Eritrea',c:'$',ph:'200'},{n:'Estonia',c:'€',ph:'500'},
+    {n:'Eswatini',c:'$',ph:'200'},{n:'Ethiopia',c:'$',ph:'200'},
+    {n:'Fiji',c:'$',ph:'400'},{n:'Finland',c:'€',ph:'600'},
+    {n:'France',c:'€',ph:'600'},{n:'Gabon',c:'$',ph:'200'},
+    {n:'Gambia',c:'$',ph:'200'},{n:'Georgia',c:'$',ph:'300'},
+    {n:'Germany',c:'€',ph:'600'},{n:'Ghana',c:'GH₵',ph:'5,000'},
+    {n:'Greece',c:'€',ph:'500'},{n:'Grenada',c:'$',ph:'300'},
+    {n:'Guatemala',c:'Q',ph:'3,000'},{n:'Guinea',c:'$',ph:'200'},
+    {n:'Guinea-Bissau',c:'$',ph:'200'},{n:'Guyana',c:'$',ph:'300'},
+    {n:'Haiti',c:'$',ph:'200'},{n:'Honduras',c:'$',ph:'300'},
+    {n:'Hungary',c:'Ft',ph:'150,000'},{n:'Iceland',c:'kr',ph:'50,000'},
+    {n:'India',c:'₹',ph:'25,000'},{n:'Indonesia',c:'Rp',ph:'5,000,000'},
+    {n:'Iran',c:'$',ph:'300'},{n:'Iraq',c:'$',ph:'300'},
+    {n:'Ireland',c:'€',ph:'600'},{n:'Israel',c:'₪',ph:'2,000'},
+    {n:'Italy',c:'€',ph:'600'},{n:'Jamaica',c:'$',ph:'400'},
+    {n:'Japan',c:'¥',ph:'60,000'},{n:'Jordan',c:'$',ph:'300'},
+    {n:'Kazakhstan',c:'$',ph:'300'},{n:'Kenya',c:'KSh',ph:'40,000'},
+    {n:'Kiribati',c:'A$',ph:'600'},{n:'Kuwait',c:'KD',ph:'150'},
+    {n:'Kyrgyzstan',c:'$',ph:'200'},{n:'Laos',c:'$',ph:'200'},
+    {n:'Latvia',c:'€',ph:'500'},{n:'Lebanon',c:'$',ph:'300'},
+    {n:'Lesotho',c:'$',ph:'200'},{n:'Liberia',c:'$',ph:'200'},
+    {n:'Libya',c:'$',ph:'300'},{n:'Liechtenstein',c:'CHF',ph:'600'},
+    {n:'Lithuania',c:'€',ph:'500'},{n:'Luxembourg',c:'€',ph:'700'},
+    {n:'Madagascar',c:'$',ph:'200'},{n:'Malawi',c:'$',ph:'200'},
+    {n:'Malaysia',c:'RM',ph:'2,000'},{n:'Maldives',c:'$',ph:'300'},
+    {n:'Mali',c:'$',ph:'200'},{n:'Malta',c:'€',ph:'500'},
+    {n:'Marshall Islands',c:'$',ph:'300'},{n:'Mauritania',c:'$',ph:'200'},
+    {n:'Mauritius',c:'Rs',ph:'15,000'},{n:'Mexico',c:'MX$',ph:'8,000'},
+    {n:'Micronesia',c:'$',ph:'300'},{n:'Moldova',c:'$',ph:'300'},
+    {n:'Monaco',c:'€',ph:'700'},{n:'Mongolia',c:'$',ph:'200'},
+    {n:'Montenegro',c:'€',ph:'400'},{n:'Morocco',c:'$',ph:'300'},
+    {n:'Mozambique',c:'$',ph:'200'},{n:'Myanmar',c:'$',ph:'200'},
+    {n:'Namibia',c:'N$',ph:'5,000'},{n:'Nauru',c:'A$',ph:'600'},
+    {n:'Nepal',c:'₨',ph:'40,000'},{n:'Netherlands',c:'€',ph:'600'},
+    {n:'New Zealand',c:'NZ$',ph:'800'},{n:'Nicaragua',c:'$',ph:'300'},
+    {n:'Niger',c:'$',ph:'200'},{n:'Nigeria',c:'₦',ph:'150,000'},
+    {n:'North Korea',c:'$',ph:'300'},{n:'North Macedonia',c:'$',ph:'300'},
+    {n:'Norway',c:'kr',ph:'5,000'},{n:'Oman',c:'OMR',ph:'200'},
+    {n:'Pakistan',c:'₨',ph:'80,000'},{n:'Palau',c:'$',ph:'300'},
+    {n:'Palestine',c:'₪',ph:'1,500'},{n:'Panama',c:'$',ph:'300'},
+    {n:'Papua New Guinea',c:'$',ph:'300'},{n:'Paraguay',c:'$',ph:'300'},
+    {n:'Peru',c:'S/',ph:'1,500'},{n:'Philippines',c:'₱',ph:'15,000'},
+    {n:'Poland',c:'zł',ph:'2,000'},{n:'Portugal',c:'€',ph:'500'},
+    {n:'Qatar',c:'QR',ph:'2,000'},{n:'Romania',c:'$',ph:'300'},
+    {n:'Russia',c:'₽',ph:'25,000'},{n:'Rwanda',c:'$',ph:'200'},
+    {n:'Saint Kitts and Nevis',c:'$',ph:'400'},{n:'Saint Lucia',c:'$',ph:'400'},
+    {n:'Saint Vincent and the Grenadines',c:'$',ph:'400'},{n:'Samoa',c:'$',ph:'300'},
+    {n:'San Marino',c:'€',ph:'500'},{n:'Sao Tome and Principe',c:'$',ph:'200'},
+    {n:'Saudi Arabia',c:'SAR',ph:'2,000'},{n:'Senegal',c:'$',ph:'200'},
+    {n:'Serbia',c:'$',ph:'300'},{n:'Seychelles',c:'$',ph:'400'},
+    {n:'Sierra Leone',c:'$',ph:'200'},{n:'Singapore',c:'S$',ph:'700'},
+    {n:'Slovakia',c:'€',ph:'500'},{n:'Slovenia',c:'€',ph:'500'},
+    {n:'Solomon Islands',c:'$',ph:'300'},{n:'Somalia',c:'$',ph:'200'},
+    {n:'South Africa',c:'R',ph:'5,000'},{n:'South Korea',c:'₩',ph:'600,000'},
+    {n:'South Sudan',c:'$',ph:'200'},{n:'Spain',c:'€',ph:'500'},
+    {n:'Sri Lanka',c:'Rs',ph:'80,000'},{n:'Sudan',c:'$',ph:'200'},
+    {n:'Suriname',c:'$',ph:'300'},{n:'Sweden',c:'kr',ph:'5,000'},
+    {n:'Switzerland',c:'CHF',ph:'700'},{n:'Syria',c:'$',ph:'200'},
+    {n:'Taiwan',c:'NT$',ph:'15,000'},{n:'Tajikistan',c:'$',ph:'200'},
+    {n:'Tanzania',c:'$',ph:'200'},{n:'Thailand',c:'฿',ph:'15,000'},
+    {n:'Timor-Leste',c:'$',ph:'300'},{n:'Togo',c:'$',ph:'200'},
+    {n:'Tonga',c:'$',ph:'300'},{n:'Trinidad and Tobago',c:'TT$',ph:'3,000'},
+    {n:'Tunisia',c:'$',ph:'300'},{n:'Turkey',c:'₺',ph:'10,000'},
+    {n:'Turkmenistan',c:'$',ph:'200'},{n:'Tuvalu',c:'A$',ph:'600'},
+    {n:'Uganda',c:'$',ph:'200'},{n:'Ukraine',c:'₴',ph:'10,000'},
+    {n:'United Arab Emirates',c:'AED',ph:'2,000'},
+    {n:'United Kingdom',c:'£',ph:'300'},
+    {n:'United States',c:'$',ph:'500'},
+    {n:'Uruguay',c:'$',ph:'400'},{n:'Uzbekistan',c:'$',ph:'300'},
+    {n:'Vanuatu',c:'$',ph:'300'},{n:'Vatican City',c:'€',ph:'600'},
+    {n:'Venezuela',c:'Bs',ph:'300'},{n:'Vietnam',c:'₫',ph:'7,000,000'},
+    {n:'Yemen',c:'$',ph:'200'},{n:'Zambia',c:'ZK',ph:'5,000'},
+    {n:'Zimbabwe',c:'$',ph:'300'}
   ];
 
-  /* Budget ranges (amounts only) */
-  var BUDGET_RANGES = ['200 – 500','500 – 1,000','1,000 – 2,500','2,500 – 5,000','5,000+'];
   var currentCurrency = '£';
 
-  /* ── Searchable Country Dropdown ── */
-  var wrap      = document.getElementById('countryWrap');
-  var inputRow  = document.getElementById('countryInputRow');
-  var searchEl  = document.getElementById('f-country-search');
-  var dropdown  = document.getElementById('countryDropdown');
-  var hidden    = document.getElementById('f-country');
+  /* ─────────────────────────────────────────
+     Searchable country dropdown
+  ───────────────────────────────────────── */
+  var wrap     = document.getElementById('countryWrap');
+  var inputRow = document.getElementById('countryInputRow');
+  var searchEl = document.getElementById('f-country-search');
+  var dropdown = document.getElementById('countryDropdown');
+  var hidden   = document.getElementById('f-country');
 
   function renderOptions(query) {
     var q = (query || '').toLowerCase().trim();
-    var filtered = q
-      ? COUNTRIES.filter(function(c){ return c.n.toLowerCase().indexOf(q) !== -1; })
+    var list = q
+      ? COUNTRIES.filter(function(c) { return c.n.toLowerCase().indexOf(q) !== -1; })
       : COUNTRIES;
 
-    if (!filtered.length) {
+    if (!list.length) {
       dropdown.innerHTML = '<div class="country-no-results">No results found.</div>';
       return;
     }
-    dropdown.innerHTML = filtered.map(function(c) {
-      var sel = hidden.value === c.n ? ' selected' : '';
-      return '<div class="country-option' + sel + '" data-name="' + c.n + '" data-currency="' + c.c + '">' + c.n + '</div>';
+    dropdown.innerHTML = list.map(function(c) {
+      var cls = hidden.value === c.n ? ' selected' : '';
+      return '<div class="country-option' + cls + '" data-name="' + c.n +
+             '" data-currency="' + c.c + '" data-ph="' + c.ph + '">' + c.n + '</div>';
     }).join('');
 
     dropdown.querySelectorAll('.country-option').forEach(function(opt) {
       opt.addEventListener('mousedown', function(e) {
         e.preventDefault();
-        selectCountry(opt.dataset.name, opt.dataset.currency);
+        selectCountry(opt.dataset.name, opt.dataset.currency, opt.dataset.ph);
       });
     });
   }
 
-  function selectCountry(name, currency) {
-    searchEl.value = name;
-    hidden.value   = name;
+  function selectCountry(name, currency, ph) {
+    searchEl.value  = name;
+    hidden.value    = name;
     currentCurrency = currency;
     wrap.classList.remove('open');
     inputRow.classList.remove('focused');
-    updateBudget(currency);
+    /* Update budget field */
+    document.getElementById('budget-currency').textContent = currency;
+    document.getElementById('f-budget').placeholder = ph || '500';
     document.getElementById('err-country').classList.remove('visible');
-  }
-
-  function updateBudget(sym) {
-    var sel = document.getElementById('f-budget');
-    var prev = sel.value;
-    var opts = sel.options;
-    /* rebuild range options (skip index 0 = placeholder, last = Not Sure) */
-    for (var i = 1; i < opts.length - 1; i++) {
-      var range = BUDGET_RANGES[i - 1];
-      if (range) {
-        opts[i].textContent = sym + range;
-        opts[i].value       = sym + range;
-      }
-    }
-    /* restore selection if still valid */
-    sel.value = prev && Array.from(opts).some(function(o){ return o.value === prev; }) ? prev : '';
   }
 
   searchEl.addEventListener('focus', function() {
@@ -843,7 +890,7 @@
 
   searchEl.addEventListener('input', function() {
     if (!wrap.classList.contains('open')) wrap.classList.add('open');
-    hidden.value = ''; /* reset until new selection */
+    hidden.value = '';
     renderOptions(searchEl.value);
   });
 
@@ -851,48 +898,116 @@
     if (!wrap.contains(e.target)) {
       wrap.classList.remove('open');
       inputRow.classList.remove('focused');
-      /* If user typed but didn't pick, clear the input */
       if (!hidden.value) searchEl.value = '';
     }
   });
 
-  /* ── Form validation & WhatsApp submit ── */
-  function show(id) { document.getElementById(id).classList.add('visible'); }
-  function hide(id) { document.getElementById(id).classList.remove('visible'); }
-  function val(id)  { return document.getElementById(id).value.trim(); }
+  /* ─────────────────────────────────────────
+     Auto-detect country via IP geolocation
+  ───────────────────────────────────────── */
+  (function autoDetect() {
+    try {
+      var xhr = new XMLHttpRequest();
+      xhr.open('GET', 'https://ipapi.co/json/', true);
+      xhr.timeout = 4000;
+      xhr.onload = function() {
+        if (xhr.status !== 200 || hidden.value) return;
+        try {
+          var data = JSON.parse(xhr.responseText);
+          var name = (data.country_name || '').trim();
+          if (!name) return;
+          for (var i = 0; i < COUNTRIES.length; i++) {
+            if (COUNTRIES[i].n.toLowerCase() === name.toLowerCase()) {
+              selectCountry(COUNTRIES[i].n, COUNTRIES[i].c, COUNTRIES[i].ph);
+              break;
+            }
+          }
+        } catch (_) {}
+      };
+      xhr.send();
+    } catch (_) {}
+  })();
 
+  /* ─────────────────────────────────────────
+     Form validation helpers
+  ───────────────────────────────────────── */
+  function showErr(id) { document.getElementById(id).classList.add('visible'); }
+  function hideErr(id) { document.getElementById(id).classList.remove('visible'); }
+  function getVal(id)  { return document.getElementById(id).value.trim(); }
+
+  /* ─────────────────────────────────────────
+     Form submit → WhatsApp
+  ───────────────────────────────────────── */
   document.getElementById('leadForm').addEventListener('submit', function(e) {
     e.preventDefault();
-    var valid    = true;
-    var name     = val('f-name');
-    var business = val('f-business');
-    var country  = val('f-country');
-    var type     = val('f-type');
-    var budget   = val('f-budget');
-    var message  = val('f-message');
 
-    if (!name)     { show('err-name');     valid = false; } else { hide('err-name'); }
-    if (!business) { show('err-business'); valid = false; } else { hide('err-business'); }
-    if (!country)  { show('err-country');  valid = false; } else { hide('err-country'); }
-    if (!type)     { show('err-type');     valid = false; } else { hide('err-type'); }
-    if (!budget)   { show('err-budget');   valid = false; } else { hide('err-budget'); }
+    var name     = getVal('f-name');
+    var business = getVal('f-business');
+    var country  = getVal('f-country');
+    var type     = getVal('f-type');
+    var budget   = getVal('f-budget');
+    var message  = getVal('f-message');
+    var valid    = true;
+
+    if (!name)     { showErr('err-name');     valid = false; } else { hideErr('err-name'); }
+    if (!business) { showErr('err-business'); valid = false; } else { hideErr('err-business'); }
+    if (!country)  { showErr('err-country');  valid = false; } else { hideErr('err-country'); }
+    if (!type)     { showErr('err-type');     valid = false; } else { hideErr('err-type'); }
+    if (!budget)   { showErr('err-budget');   valid = false; } else { hideErr('err-budget'); }
 
     if (!valid) return;
 
-    var lines = [
-      'Hello Vesprate Digital \uD83D\uDC4B',
-      '',
-      'Name: '         + name,
-      'Business: '     + business,
-      'Country: '      + country,
-      'Website Type: ' + type,
-      'Budget: '       + budget,
-    ];
-    if (message) lines.push('Message: ' + message);
-    lines.push('', 'I want a free website demo.');
+    /* Loading state */
+    var btn        = document.getElementById('submitBtn');
+    var label      = document.getElementById('submitLabel');
+    var successEl  = document.getElementById('formSuccess');
+    btn.disabled   = true;
+    label.textContent = 'Opening WhatsApp\u2026';
 
-    window.location.href =
-      'https://wa.me/message/NBEZSE7HP5UBH1?text=' + encodeURIComponent(lines.join('\n'));
+    /* Build professional WhatsApp message */
+    var budgetLine = currentCurrency + budget;
+    var msgParts = [
+      'Hello VESPRATE DIGITAL,',
+      '',
+      'I would like a website for my business.',
+      '',
+      'Full Name: '     + name,
+      'Business Name: ' + business,
+      'Country: '       + country,
+      'Website Type: '  + type,
+      'Budget: '        + budgetLine,
+      '',
+      'Additional Information:',
+      message ? message : '(none)',
+      '',
+      'Please let me know the next steps.',
+      '',
+      'Thank you.'
+    ];
+
+    var encoded = encodeURIComponent(msgParts.join('\n'));
+    var waUrl   = 'https://wa.me/2349033856757?text=' + encoded;
+
+    /* Show success banner, then open WhatsApp */
+    successEl.classList.add('visible');
+
+    setTimeout(function() {
+      /* Cross-platform WhatsApp open — works on Android, iOS, desktop */
+      var link = document.createElement('a');
+      link.href   = waUrl;
+      link.target = '_blank';
+      link.rel    = 'noopener noreferrer';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+
+      /* Reset form state after redirect */
+      setTimeout(function() {
+        btn.disabled      = false;
+        label.textContent = 'Send Request';
+        successEl.classList.remove('visible');
+      }, 5000);
+    }, 1200);
   });
 
 })();
